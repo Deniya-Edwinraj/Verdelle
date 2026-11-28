@@ -50,7 +50,7 @@ export default function Register() {
   const onSubmit = async (d) => {
     await new Promise((r) => setTimeout(r, 500));
     createUser({ firstName: d.firstName, lastName: d.lastName, email: d.email }); // password intentionally discarded
-    notify('Welcome to Verdelle — your account is ready');
+    notify('Welcome to Verdelle - your account is ready');
     navigate('/account');
   };
 

@@ -163,7 +163,7 @@ export function ProductImage({ product, view = 'front', className = '', bg = '#F
   const front = PHOTOS.products[product.slug];
   const extra = PHOTOS.gallery?.[`${product.slug}-${view}`];
   const a = product.art;
-  const label = `${product.name}${product.art.species !== 'none' ? ` in a ${a.pot} pot` : ''} — illustrated`;
+  const label = `${product.name}${product.art.species !== 'none' ? ` in a ${a.pot} pot` : ''} - illustrated`;
   if (view === 'front' && front) return <Art photo={front} alt={product.imageAlt} className={className} />;
   if (extra) return <Art photo={extra} alt={product.imageAlt} className={className} />;
   // No dedicated gallery photo: reuse the main photo, zoomed for the leaf / pot close-ups.

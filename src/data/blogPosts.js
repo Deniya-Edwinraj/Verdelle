@@ -21,7 +21,7 @@ export const blogPosts = [
       { h2: '3. Snake Plant' },
       { p: 'Architectural leaves and a love of neglect. Overwatering is the main thing to avoid.' },
       { h2: '4. Spider Plant' },
-      { p: 'Cheerful, pet-friendly and generous — it produces baby plantlets you can share.' },
+      { p: 'Cheerful, pet-friendly and generous - it produces baby plantlets you can share.' },
       { h2: '5. Peperomia' },
       { p: 'Compact and tidy, ideal for desks and shelves.' },
       { tip: 'Choose a plant for the light you have, not the light you wish you had.' },
@@ -30,7 +30,7 @@ export const blogPosts = [
   {
     slug: 'air-purifying-plants',
     title: 'Top 5 Air-Purifying Plants',
-    excerpt: 'Breathe easier with these leafy favourites — plus what the science actually says.',
+    excerpt: 'Breathe easier with these leafy favourites - plus what the science actually says.',
     tag: 'Plant Picks',
     date: '2026-09-24',
     author: 'The Verdelle Team',
@@ -40,9 +40,9 @@ export const blogPosts = [
     body: [
       { p: 'You’ve probably seen lists of “air-purifying plants”. Many trace back to laboratory studies in sealed chambers. In a real home, ventilation does far more for air quality than a handful of plants.' },
       { h2: 'So why grow them?' },
-      { p: 'Plants make rooms feel calmer, fresher and more alive — and that’s reason enough. These five are classics for good reason.' },
-      { ul: ['Peace Lily — elegant and low-light tolerant', 'Spider Plant — easy and pet-friendly', 'Snake Plant — sculptural and drought tolerant', 'Areca Palm — soft, feathery fronds', 'Pothos — trailing and forgiving'] },
-      { tip: 'Open a window when you can — plants and fresh air make a great team.' },
+      { p: 'Plants make rooms feel calmer, fresher and more alive - and that’s reason enough. These five are classics for good reason.' },
+      { ul: ['Peace Lily - elegant and low-light tolerant', 'Spider Plant - easy and pet-friendly', 'Snake Plant - sculptural and drought tolerant', 'Areca Palm - soft, feathery fronds', 'Pothos - trailing and forgiving'] },
+      { tip: 'Open a window when you can - plants and fresh air make a great team.' },
     ],
   },
   {
@@ -76,7 +76,7 @@ export const blogPosts = [
     image: 'lowlight',
     related: ['zz-plant', 'chinese-evergreen', 'snake-plant', 'calathea'],
     body: [
-      { p: '“Low light” still means some natural light — no plant thrives in total darkness. These tolerate dimmer rooms better than most.' },
+      { p: '“Low light” still means some natural light - no plant thrives in total darkness. These tolerate dimmer rooms better than most.' },
       { ul: ['ZZ Plant', 'Chinese Evergreen', 'Snake Plant', 'Peace Lily', 'Calathea (pet-friendly)'] },
       { h2: 'Adjust your care' },
       { p: 'Plants in low light use water more slowly, so water less often and skip fertiliser in winter.' },
@@ -85,7 +85,7 @@ export const blogPosts = [
   {
     slug: 'styling-plants-small-spaces',
     title: 'Styling Plants in Small Spaces',
-    excerpt: 'Shelves, hanging planters and corners — ideas for greening a compact home.',
+    excerpt: 'Shelves, hanging planters and corners - ideas for greening a compact home.',
     tag: 'Home Styling',
     date: '2026-08-12',
     author: 'The Verdelle Team',
@@ -103,7 +103,7 @@ export const blogPosts = [
   {
     slug: 'pet-friendly-plant-guide',
     title: 'A Guide to Pet-Friendly Plants',
-    excerpt: 'Which houseplants are listed as non-toxic to cats and dogs — and how to keep curious pets safe.',
+    excerpt: 'Which houseplants are listed as non-toxic to cats and dogs - and how to keep curious pets safe.',
     tag: 'Plant Picks',
     date: '2026-07-30',
     author: 'The Verdelle Team',
@@ -116,7 +116,7 @@ export const blogPosts = [
       { ul: ['Spider Plant', 'Areca Palm', 'Boston Fern', 'Calathea', 'Peperomia'] },
       { h2: 'Even “safe” plants can upset tummies' },
       { p: 'Non-toxic doesn’t mean edible. Discourage nibbling and contact your vet if your pet seems unwell.' },
-      { tip: 'Many popular plants — including pothos, monstera and ZZ — are toxic to pets. Place them out of reach.' },
+      { tip: 'Many popular plants - including pothos, monstera and ZZ - are toxic to pets. Place them out of reach.' },
     ],
   },
 ];

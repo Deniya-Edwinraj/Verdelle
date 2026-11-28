@@ -35,7 +35,7 @@ export function Hero() {
             Discover beautiful indoor plants for every corner of your home
           </h1>
           <p className="mt-5 max-w-md animate-fade-up text-[15px] leading-relaxed text-white/85 [animation-delay:160ms]">
-            From indoor greens to outdoor blooms — shop plants, pots, and care tools delivered with love.
+            From indoor greens to outdoor blooms - shop plants, pots, and care tools delivered with love.
           </p>
           <div className="mt-7 flex animate-fade-up flex-wrap items-center gap-5 [animation-delay:240ms]">
             <Link to="/shop" className="btn-primary h-11 px-6 ring-1 ring-white/25">
@@ -99,7 +99,7 @@ export function Hero() {
             {[
               ['Choose your plant', 'Filter by light, care level and pet safety to find the right match for your space.'],
               ['We pack it with care', 'Plants are watered, wrapped and boxed with the soil secured for the journey.'],
-              ['Unbox and settle in', 'Every order includes a care card — and our plant-care guides are always free.'],
+              ['Unbox and settle in', 'Every order includes a care card - and our plant-care guides are always free.'],
             ].map(([t, d], i) => (
               <li key={t} className="flex gap-4">
                 <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-forest text-sm font-semibold text-white">{i + 1}</span>
@@ -120,9 +120,9 @@ export function Hero() {
 
 /* 4. Benefits around a central plant */
 const BENEFITS = [
-  { icon: Truck, title: 'Free and Fast Delivery', body: `Plants delivered fresh to your door — free on orders over $${SITE.freeShippingThreshold}.` },
+  { icon: Truck, title: 'Free and Fast Delivery', body: `Plants delivered fresh to your door - free on orders over $${SITE.freeShippingThreshold}.` },
   { icon: RotateCcw, title: 'Hassle-Free Returns', body: 'Changed your mind? Return eligible items within 30 days, no stress.' },
-  { icon: Headphones, title: '24/7 Customer Support', body: 'We’re here whenever you need us — day or night.' },
+  { icon: Headphones, title: '24/7 Customer Support', body: 'We’re here whenever you need us - day or night.' },
   { icon: ShieldCheck, title: 'Secure Payments', body: 'Pay safely with encrypted checkout.' },
 ];
 
@@ -173,7 +173,7 @@ export function BenefitsAroundPlant() {
           <h2 id="why-title" className="mt-4 text-[34px] font-semibold leading-tight md:text-[44px]">
             Why shop with <em className="font-serif italic text-botanical">Verdelle</em>?
           </h2>
-          <p className="mx-auto mt-4 max-w-md text-[15px] leading-relaxed text-muted">From our screen to your space — we make plant shopping smooth, considered and stress-free.</p>
+          <p className="mx-auto mt-4 max-w-md text-[15px] leading-relaxed text-muted">From our screen to your space - we make plant shopping smooth, considered and stress-free.</p>
         </div>
 
         <div className="mt-12 grid items-center gap-8 md:mt-16 lg:grid-cols-[1fr_minmax(280px,380px)_1fr] lg:gap-16">
@@ -300,7 +300,7 @@ export function FavoritePlants() {
           <h2 id="fav-title" className="mt-4 text-[34px] font-semibold leading-tight md:text-[44px]">
             Our <em className="font-serif italic text-botanical">favourite</em> plants
           </h2>
-          <p className="mt-3 max-w-md text-[15px] leading-relaxed text-muted">Take home one of our favourites — easy to care for, hard not to love.</p>
+          <p className="mt-3 max-w-md text-[15px] leading-relaxed text-muted">Take home one of our favourites - easy to care for, hard not to love.</p>
         </div>
 
         <div role="tablist" aria-label="Filter favourite plants" className="no-scrollbar mx-auto mt-8 flex w-fit max-w-full gap-1 overflow-x-auto rounded-full border border-line bg-white p-1.5 shadow-soft">
@@ -369,7 +369,7 @@ export function SaleBanner() {
               <h2 id="sale-title" className="mt-6 max-w-md text-[26px] font-semibold leading-snug text-white md:text-[32px]">
                 Spring into green with <em className="font-serif italic text-mist">easy-care</em> indoor favourites
               </h2>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/75">Bring life to your home with vibrant, forgiving greens — now at a special seasonal price.</p>
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/75">Bring life to your home with vibrant, forgiving greens - now at a special seasonal price.</p>
 
               <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-white/85">
                 <li className="flex items-center gap-2">
@@ -515,7 +515,7 @@ export function Newsletter() {
               <h2 id="nl-title" className="mt-4 max-w-md text-[32px] font-semibold leading-tight text-white md:text-[42px]">
                 Get the <em className="font-serif italic text-mist">green</em> in your inbox
               </h2>
-              <p className="mt-4 max-w-md text-[15px] leading-relaxed text-white/75">Seasonal care tips, first look at new arrivals and members-only offers — a calm, monthly note from our greenhouse.</p>
+              <p className="mt-4 max-w-md text-[15px] leading-relaxed text-white/75">Seasonal care tips, first look at new arrivals and members-only offers - a calm, monthly note from our greenhouse.</p>
               <ul className="mt-6 flex flex-wrap gap-2">
                 {[
                   [Sprout, 'Care tips'],
@@ -536,7 +536,7 @@ export function Newsletter() {
                 <NewsletterForm variant="pill" />
               </div>
               <p className="mt-1 flex items-center gap-1.5 text-[11px] text-white/55">
-                <Lock size={11} aria-hidden="true" /> We respect your inbox — no spam, ever.
+                <Lock size={11} aria-hidden="true" /> We respect your inbox - no spam, ever.
               </p>
             </div>
           </div>

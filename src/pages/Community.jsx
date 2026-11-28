@@ -29,9 +29,9 @@ function shrink(file, max = 900) {
   });
 }
 
-/** MyVerdelle — customer photos shared here or attached to product reviews. */
+/** MyVerdelle - customer photos shared here or attached to product reviews. */
 export default function Community() {
-  usePageMeta('MyVerdelle', 'Real plants in real homes — photos shared by the Verdelle community.');
+  usePageMeta('MyVerdelle', 'Real plants in real homes - photos shared by the Verdelle community.');
   const notify = useToast();
   const [posts, setPosts] = useLocalStorage('gn_gallery', []);
   const [reviews] = useLocalStorage('gn_reviews', {});
@@ -58,7 +58,7 @@ export default function Community() {
       setPhoto(await shrink(f));
       setError('');
     } catch {
-      setError('We couldn’t read that image — try another one');
+      setError('We couldn’t read that image - try another one');
     }
   };
 
@@ -168,7 +168,7 @@ export default function Community() {
             <p className="mt-6 font-serif text-[28px] text-ink">
               Be the first to <em className="italic text-botanical">share</em>
             </p>
-            <p className="mt-2 max-w-sm text-sm text-muted">Photos you share here — and photos added to product reviews — appear in this gallery.</p>
+            <p className="mt-2 max-w-sm text-sm text-muted">Photos you share here - and photos added to product reviews - appear in this gallery.</p>
             <button onClick={() => setOpen(true)} className="mt-6 inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-botanical">
               <ImagePlus size={16} /> Share a photo
             </button>

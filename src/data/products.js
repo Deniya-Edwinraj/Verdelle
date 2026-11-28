@@ -1,9 +1,9 @@
-// Mock catalogue — kept separate from UI so an API can replace it later.
+// Mock catalogue - kept separate from UI so an API can replace it later.
 // Prices are USD demo prices. Sale items use the site-wide "Spring into Green" 25% discount,
 // computed from each size's regular price so listing, product page, cart and checkout always agree.
 // Pet safety follows ASPCA toxic/non-toxic listings; it is general guidance, not veterinary advice.
 
-import { SITE } from './site';
+import { SITE } from './site.js';
 
 const POT_OPTIONS = [
   { label: 'Nursery grow pot', price: 0 },
@@ -28,7 +28,7 @@ function make(p) {
     potOptions: p.type === 'planter' ? [] : POT_OPTIONS,
     images: [{ view: 'front' }, { view: 'room' }, { view: 'detail' }, { view: 'pot' }],
     imageAlt: `${p.name} (${p.botanical}) in a ${p.art.pot} pot`,
-    shipping: 'Ships in a recyclable, padded box with the soil secured — usually dispatched within 1–2 business days.',
+    shipping: 'Ships in a recyclable, padded box with the soil secured - usually dispatched within 1–2 business days.',
     reviewCount: 0,
     ...p,
     sizes: sizeList,
@@ -48,7 +48,7 @@ export const PET = {
   safe: { label: 'Pet-friendly', detail: 'Listed as non-toxic to cats and dogs by the ASPCA. Still discourage nibbling.', tone: 'safe' },
   toxic: { label: 'Toxic to pets', detail: 'Listed as toxic to cats and dogs by the ASPCA. Keep out of reach of pets and children.', tone: 'toxic' },
   unknown: { label: 'Pet safety: check before purchasing', detail: 'We don’t have confirmed toxicity data. Please check with your vet before purchasing.', tone: 'unknown' },
-  na: { label: 'Not a plant', detail: 'Ceramic planter — no plant included.', tone: 'unknown' },
+  na: { label: 'Not a plant', detail: 'Ceramic planter - no plant included.', tone: 'unknown' },
 };
 
 export const products = [
@@ -64,7 +64,7 @@ export const products = [
   make({
     id: 'gn-002', slug: 'peace-lily', name: 'Peace Lily', botanical: 'Spathiphyllum wallisii', plantType: 'Flowering',
     art: { species: 'peace-lily', pot: 'basket' },
-    description: 'Elegant dark leaves and pure white blooms. Tolerates lower light and droops dramatically when dry — then perks right back up after a drink.',
+    description: 'Elegant dark leaves and pure white blooms. Tolerates lower light and droops dramatically when dry - then perks right back up after a drink.',
     growth: 'Clumping, with blooms on tall stems.', matureSize: '40–65 cm tall',
     sizes: sizes(28, 36), onSale: true, rating: 4.7, reviewCount: 188,
     light: ['Low', 'Medium'], watering: 'Weekly', humidity: 'Average', temperature: '18–27°C (65–80°F)', difficulty: 'Easy', pet: 'toxic',
@@ -109,7 +109,7 @@ export const products = [
   make({
     id: 'gn-007', slug: 'pothos', name: 'Pothos', botanical: 'Epipremnum aureum', plantType: 'Trailing',
     art: { species: 'pothos', pot: 'concrete' },
-    description: 'Marbled, heart-shaped leaves on fast-growing vines. Let it trail from a shelf or train it up a pole — it’s happy almost anywhere.',
+    description: 'Marbled, heart-shaped leaves on fast-growing vines. Let it trail from a shelf or train it up a pole - it’s happy almost anywhere.',
     growth: 'Fast-growing trailing vines.', matureSize: 'Vines 1–3 m long',
     sizes: sizes(24, 32), onSale: true, rating: 4.9, reviewCount: 341,
     light: ['Low', 'Medium', 'Bright indirect'], watering: 'Every 1–2 weeks', humidity: 'Average', temperature: '16–29°C (60–85°F)', difficulty: 'Easy', pet: 'toxic',
@@ -136,7 +136,7 @@ export const products = [
   make({
     id: 'gn-010', slug: 'snake-plant', name: 'Snake Plant', botanical: 'Dracaena trifasciata', plantType: 'Succulents',
     art: { species: 'snake', pot: 'basket' },
-    description: 'Architectural, sword-like leaves edged in gold. Thrives on neglect and handles low light — just don’t overwater it.',
+    description: 'Architectural, sword-like leaves edged in gold. Thrives on neglect and handles low light - just don’t overwater it.',
     growth: 'Slow, upright clumps.', matureSize: '60–100 cm tall',
     sizes: sizes(26, 39, 68), rating: 4.9, reviewCount: 289,
     light: ['Low', 'Medium', 'Bright indirect'], watering: 'Every 3–4 weeks', humidity: 'Low', temperature: '15–29°C (60–85°F)', difficulty: 'Easy', pet: 'toxic',
@@ -181,7 +181,7 @@ export const products = [
   make({
     id: 'gn-015', slug: 'boston-fern', name: 'Boston Fern', botanical: 'Nephrolepis exaltata', plantType: 'Ferns',
     art: { species: 'boston-fern', pot: 'terracotta' },
-    description: 'Lush, cascading fronds that love humidity — perfect for bathrooms and bright kitchens. Pet-friendly and endlessly soft.',
+    description: 'Lush, cascading fronds that love humidity - perfect for bathrooms and bright kitchens. Pet-friendly and endlessly soft.',
     growth: 'Arching fronds; great in hanging baskets.', matureSize: '40–90 cm wide',
     sizes: sizes(22, 34), rating: 4.4, reviewCount: 87,
     light: ['Medium', 'Bright indirect'], watering: 'Weekly', humidity: 'High', temperature: '16–24°C (60–75°F)', difficulty: 'Moderate', pet: 'safe',
@@ -208,7 +208,7 @@ export const products = [
   make({
     id: 'gn-018', slug: 'string-of-pearls', name: 'String of Pearls', botanical: 'Curio rowleyanus', plantType: 'Trailing',
     art: { species: 'string-of-pearls', pot: 'terracotta' },
-    description: 'Cascading strands of bead-like leaves — beautiful spilling from a shelf or hanging planter. Water sparingly.',
+    description: 'Cascading strands of bead-like leaves - beautiful spilling from a shelf or hanging planter. Water sparingly.',
     growth: 'Trailing strands.', matureSize: 'Strands up to 60–90 cm',
     sizes: sizes(22, 30), rating: 4.3, reviewCount: 64,
     light: ['Bright indirect'], watering: 'Every 2–3 weeks', humidity: 'Low', temperature: '16–27°C (60–80°F)', difficulty: 'Advanced', pet: 'toxic',
@@ -254,73 +254,73 @@ export const products = [
     id: 'gn-023', slug: 'ceramic-planter', name: 'Matte Ceramic Planter', botanical: 'Glazed stoneware with drainage hole', plantType: 'Pots & Planters', type: 'planter',
     art: { species: 'none', pot: 'white' },
     description: 'A minimal matte planter with a drainage hole and matching saucer. Fits our Small, Medium and Large grow pots.',
-    growth: '—', matureSize: '—',
+    growth: '-', matureSize: '-',
     sizes: [
       { label: 'Small', detail: 'Fits 12 cm grow pot', price: 18 },
       { label: 'Medium', detail: 'Fits 17 cm grow pot', price: 26 },
       { label: 'Large', detail: 'Fits 24 cm grow pot', price: 42 },
     ],
     rating: 4.8, reviewCount: 143,
-    light: [], watering: '—', humidity: '—', temperature: '—', difficulty: 'Easy', pet: 'na',
+    light: [], watering: '-', humidity: '-', temperature: '-', difficulty: 'Easy', pet: 'na',
     stock: 'in-stock', bestSeller: false, isNew: false, collections: ['pots-and-planters'], careGuide: 'drainage-and-repotting', popularity: 73, createdAt: '2026-02-26',
     shipping: 'Ships double-boxed with recycled paper padding.',
   }),
   make({
     id: 'gn-024', slug: 'terracotta-pot-set', name: 'Terracotta Pot Set', botanical: 'Unglazed clay, set of 3 with saucers', plantType: 'Pots & Planters', type: 'planter',
     art: { species: 'none', pot: 'terracotta' },
-    description: 'Breathable classic terracotta that helps soil dry evenly — ideal for succulents, snake plants and anyone prone to overwatering.',
-    growth: '—', matureSize: '—',
+    description: 'Breathable classic terracotta that helps soil dry evenly - ideal for succulents, snake plants and anyone prone to overwatering.',
+    growth: '-', matureSize: '-',
     sizes: [{ label: 'Set of 3', detail: '10, 12 and 15 cm', price: 24 }],
     rating: 4.7, reviewCount: 88,
-    light: [], watering: '—', humidity: '—', temperature: '—', difficulty: 'Easy', pet: 'na',
+    light: [], watering: '-', humidity: '-', temperature: '-', difficulty: 'Easy', pet: 'na',
     stock: 'in-stock', bestSeller: false, isNew: true, collections: ['pots-and-planters'], careGuide: 'drainage-and-repotting', popularity: 60, createdAt: '2026-08-30',
     shipping: 'Ships double-boxed with recycled paper padding.',
   }),
   make({
     id: 'gn-025', slug: 'letterbox-peperomia', name: 'Letterbox Peperomia', botanical: 'Peperomia obtusifolia', plantType: 'Foliage', letterbox: true,
     art: { species: 'peperomia', pot: 'white' },
-    description: 'A glossy, compact peperomia that slips through the letterbox in a flat-pack gift box — with a fold-out planter and a care card. No one needs to be home.',
-    growth: 'Compact — perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
+    description: 'A glossy, compact peperomia that slips through the letterbox in a flat-pack gift box - with a fold-out planter and a care card. No one needs to be home.',
+    growth: 'Compact - perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
     sizes: [{ label: 'Letterbox', detail: 'Fits through a standard letterbox · flat-packed', price: 22 }],
     rating: 0, reviewCount: 0,
     light: ['Medium','Bright indirect'], watering: 'Every 1–2 weeks', humidity: 'Average', temperature: '16–27°C (60–80°F)', difficulty: 'Easy', pet: 'safe',
     stock: 'in-stock', bestSeller: false, isNew: true, collections: ['desk-plants'], careGuide: 'beginners-indoor-plant-care', popularity: 55, createdAt: '2026-11-15',
-    shipping: 'Flat-packed to fit through a standard letterbox — no one needs to be home. Usually dispatched within 1–2 business days.',
+    shipping: 'Flat-packed to fit through a standard letterbox - no one needs to be home. Usually dispatched within 1–2 business days.',
   }),
   make({
     id: 'gn-026', slug: 'letterbox-succulent-trio', name: 'Letterbox Succulent Trio', botanical: 'Assorted succulents', plantType: 'Succulents', letterbox: true,
     art: { species: 'aloe', pot: 'terracotta' },
-    description: 'Three sun-loving succulents in a letterbox-friendly gift box with mini terracotta pots — a cheerful thank-you that’s almost impossible to kill.',
-    growth: 'Compact — perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
+    description: 'Three sun-loving succulents in a letterbox-friendly gift box with mini terracotta pots - a cheerful thank-you that’s almost impossible to kill.',
+    growth: 'Compact - perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
     sizes: [{ label: 'Letterbox', detail: 'Fits through a standard letterbox · flat-packed', price: 26 }],
     rating: 0, reviewCount: 0,
     light: ['Bright indirect','Direct'], watering: 'Every 3–4 weeks', humidity: 'Average', temperature: '16–27°C (60–80°F)', difficulty: 'Easy', pet: 'unknown',
     stock: 'in-stock', bestSeller: false, isNew: true, collections: ['desk-plants'], careGuide: 'beginners-indoor-plant-care', popularity: 55, createdAt: '2026-11-15',
-    shipping: 'Flat-packed to fit through a standard letterbox — no one needs to be home. Usually dispatched within 1–2 business days.',
+    shipping: 'Flat-packed to fit through a standard letterbox - no one needs to be home. Usually dispatched within 1–2 business days.',
   }),
   make({
     id: 'gn-027', slug: 'letterbox-pothos', name: 'Letterbox Pothos', botanical: 'Epipremnum aureum', plantType: 'Trailing', letterbox: true,
     art: { species: 'pothos', pot: 'basket' },
     description: 'A trailing pothos cutting, already rooted, in a flat-packed gift box. Grows fast, forgives forgetful watering and looks lovely on a shelf.',
-    growth: 'Compact — perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
+    growth: 'Compact - perfect for shelves, desks and windowsills.', matureSize: '15–25 cm tall',
     sizes: [{ label: 'Letterbox', detail: 'Fits through a standard letterbox · flat-packed', price: 24 }],
     rating: 0, reviewCount: 0,
     light: ['Low','Medium','Bright indirect'], watering: 'Every 1–2 weeks', humidity: 'Average', temperature: '16–27°C (60–80°F)', difficulty: 'Easy', pet: 'toxic',
     stock: 'in-stock', bestSeller: false, isNew: true, collections: ['desk-plants'], careGuide: 'beginners-indoor-plant-care', popularity: 55, createdAt: '2026-11-15',
-    shipping: 'Flat-packed to fit through a standard letterbox — no one needs to be home. Usually dispatched within 1–2 business days.',
+    shipping: 'Flat-packed to fit through a standard letterbox - no one needs to be home. Usually dispatched within 1–2 business days.',
   }),
 ];
 
 /* ---------------- shop categories (URL /shop/:category) ---------------- */
 export const CATEGORIES = [
-  { slug: 'new-arrivals', name: 'New Arrivals', blurb: 'Fresh from the greenhouse — the newest additions to the Verdelle family.', test: (p) => p.isNew },
+  { slug: 'new-arrivals', name: 'New Arrivals', blurb: 'Fresh from the greenhouse - the newest additions to the Verdelle family.', test: (p) => p.isNew },
   { slug: 'easy-care', name: 'Easy-Care', blurb: 'Forgiving, resilient plants for busy schedules and first-time plant parents.', test: (p) => p.type === 'plant' && p.difficulty === 'Easy' },
   { slug: 'low-light', name: 'Low-Light', blurb: 'Plants that tolerate dimmer rooms and north-facing windows.', test: (p) => p.light.includes('Low') },
   { slug: 'pet-friendly', name: 'Pet-Friendly', blurb: 'Plants listed as non-toxic to cats and dogs by the ASPCA.', test: (p) => p.pet === 'safe' },
   { slug: 'flowering', name: 'Flowering', blurb: 'Blooming houseplants that add colour between the greens.', test: (p) => !!p.flowering },
   { slug: 'large-plants', name: 'Large Plants', blurb: 'Statement floor plants available in our Large size.', test: (p) => p.type === 'plant' && p.sizes.some((s) => s.label === 'Large') },
   { slug: 'pots-and-planters', name: 'Pots & Planters', blurb: 'Planters, pots and saucers to give your plants a beautiful home.', test: (p) => p.type === 'planter' },
-  { slug: 'letterbox', name: 'Letterbox Plants', blurb: 'Gift-boxed plants that fit through the letterbox — no one needs to be home to receive them.', test: (p) => !!p.letterbox },
+  { slug: 'letterbox', name: 'Letterbox Plants', blurb: 'Gift-boxed plants that fit through the letterbox - no one needs to be home to receive them.', test: (p) => !!p.letterbox },
   { slug: 'sale', name: 'Spring Sale', blurb: `${Math.round(SITE.saleDiscount * 100)}% off selected indoor plants while stocks last.`, test: (p) => p.discount > 0 },
 ];
 

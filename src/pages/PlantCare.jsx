@@ -35,7 +35,7 @@ export default function PlantCare() {
 
   return (
     <>
-      <PageHero eyebrow="Plant Care hub" title="Grow with confidence" subtitle="Practical, plain-English guides to keep your plants thriving. Every home is different — use these as a starting point." crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Care' }]} plants={['calathea', 'pothos']} />
+      <PageHero eyebrow="Plant Care hub" title="Grow with confidence" subtitle="Practical, plain-English guides to keep your plants thriving. Every home is different - use these as a starting point." crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Care' }]} plants={['calathea', 'pothos']} />
 
       {/* Quick topic cards, floating over the hero curve */}
       <section className="container relative z-10 -mt-16 md:-mt-24">

@@ -7,7 +7,7 @@ import CartDrawer from '../cart/CartDrawer';
 import CompareBar from '../products/CompareBar';
 import NewsletterPopup from '../forms/NewsletterPopup';
 import CookieConsent from './CookieConsent';
-import ChatWidget from './ChatWidget';
+import LiveChat from './LiveChat';
 import { LoadingSkeleton, ScrollToTop } from '../ui';
 
 /** Scrolls to a section from `#id` in the URL, or from `state.scrollTo` (keeps the URL clean). */
@@ -46,7 +46,7 @@ export default function Layout() {
       <CompareBar />
       <NewsletterPopup />
       <CookieConsent />
-      <ChatWidget />
+      <LiveChat />
     </div>
   );
 }

@@ -20,7 +20,7 @@ function Eyebrow({ children }) {
 }
 
 export default function Subscription() {
-  usePageMeta('Plant Subscription', 'A new, healthy plant delivered every month or season — easy-care, pet-friendly or statement plants, with a matching planter.');
+  usePageMeta('Plant Subscription', 'A new, healthy plant delivered every month or season - easy-care, pet-friendly or statement plants, with a matching planter.');
   const { user } = useAuth();
   const notify = useToast();
   const [subs, setSubs] = useLocalStorage('gn_subscriptions', []);
@@ -182,7 +182,7 @@ export default function Subscription() {
                 A new skill in <em className="font-normal italic text-botanical">every box</em>
               </h2>
             </div>
-            <p className="max-w-sm text-sm text-muted">Each delivery includes a short, illustrated lesson card — so you grow as a plant parent while your collection grows.</p>
+            <p className="max-w-sm text-sm text-muted">Each delivery includes a short, illustrated lesson card - so you grow as a plant parent while your collection grows.</p>
           </div>
           <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {BOX_LESSONS.map(([month, title, body]) => (
@@ -318,7 +318,7 @@ export default function Subscription() {
               onClick={done ? () => setDone(null) : subscribe}
               className="group mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-white text-sm font-semibold text-forest transition hover:bg-mist"
             >
-              {done ? 'Start another subscription' : `Subscribe — ${money(price)} ${freqLabel}`}
+              {done ? 'Start another subscription' : `Subscribe - ${money(price)} ${freqLabel}`}
               <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
             </button>
             <p className="mt-3 text-center text-[11px] text-white/50">Pause, skip or cancel any time.</p>
@@ -336,10 +336,10 @@ export default function Subscription() {
           <Accordion
             defaultOpen={-1}
             items={[
-              ['Will I get the same plant twice?', 'No — we keep track of what you’ve received and pick something new each time, matched to your club.'],
+              ['Will I get the same plant twice?', 'No - we keep track of what you’ve received and pick something new each time, matched to your club.'],
               ['Can I pause or skip a delivery?', 'Yes. Pause, skip or cancel any time from your account before your next box is packed.'],
-              ['What if my plant arrives damaged?', 'Every subscription plant is covered by our plant guarantee — send us a photo and we’ll replace it.'],
-              ['Can I give a subscription as a gift?', 'Absolutely — choose “As a gift” and we’ll include a gift note with the first box.'],
+              ['What if my plant arrives damaged?', 'Every subscription plant is covered by our plant guarantee - send us a photo and we’ll replace it.'],
+              ['Can I give a subscription as a gift?', 'Absolutely - choose “As a gift” and we’ll include a gift note with the first box.'],
             ].map(([title, body]) => ({ title, content: <p>{body}</p> }))}
           />
         </div>

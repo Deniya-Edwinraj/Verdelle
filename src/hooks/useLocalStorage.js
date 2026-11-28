@@ -16,7 +16,7 @@ export function useLocalStorage(key, initial) {
     try {
       window.localStorage.setItem(key, JSON.stringify(value));
     } catch {
-      /* storage unavailable — keep in memory */
+      /* storage unavailable - keep in memory */
     }
   }, [key, value]);
   return [value, setValue];

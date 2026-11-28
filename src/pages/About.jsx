@@ -41,7 +41,7 @@ function Frond({ className = '', leaves = 13 }) {
 }
 
 export default function About() {
-  usePageMeta('Our Story', 'Meet Verdelle — our story, mission, plant-quality promise and sustainable packaging approach.');
+  usePageMeta('Our Story', 'Meet Verdelle - our story, mission, plant-quality promise and sustainable packaging approach.');
   return (
     <>
       <PageHero eyebrow="Our story" title="Rooted in a love of green spaces" subtitle="Verdelle started with a simple idea: everyone deserves a home that feels alive." crumbs={[{ label: 'Home', to: '/' }, { label: 'About' }]} plants={['monstera', 'fiddle']} />
@@ -135,7 +135,7 @@ export default function About() {
               To make living with plants <em className="font-normal italic text-sage-soft">simple, joyful</em> and accessible.
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-[15px] leading-relaxed text-white/70 md:text-base">
-              We help you choose the right plant for your light and lifestyle, deliver it in great condition, and back it with honest, practical care advice — including clear pet-safety information.
+              We help you choose the right plant for your light and lifestyle, deliver it in great condition, and back it with honest, practical care advice - including clear pet-safety information.
             </p>
           </div>
 

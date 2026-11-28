@@ -6,7 +6,7 @@ export const collections = [
     name: 'Low-Maintenance Greens',
     tag: 'Easiest',
     tagline: 'Elevate your space with easy-care indoor plants.',
-    description: 'Thriving, beautiful plants that forgive a missed watering and adapt to most rooms — perfect for busy lives or first-time plant parents.',
+    description: 'Thriving, beautiful plants that forgive a missed watering and adapt to most rooms - perfect for busy lives or first-time plant parents.',
     feature: { species: 'zz', pot: 'white' },
   },
   {
@@ -14,7 +14,7 @@ export const collections = [
     name: 'Garden-Ready Plants',
     tag: 'Outdoors',
     tagline: 'Hardy greens that can enjoy a sheltered patio in warm months.',
-    description: 'Sun-loving plants that appreciate a summer holiday on a sheltered balcony or patio — bring them back indoors before nights turn cool.',
+    description: 'Sun-loving plants that appreciate a summer holiday on a sheltered balcony or patio - bring them back indoors before nights turn cool.',
     feature: { species: 'areca', pot: 'concrete' },
   },
   {
@@ -22,7 +22,7 @@ export const collections = [
     name: 'Air-Purifying Favorites',
     tag: 'Popular',
     tagline: 'Leafy classics loved for fresher-feeling rooms.',
-    description: 'Plants popularly associated with cleaner indoor air. Their real gift is how good they make a room feel — ventilation still matters most.',
+    description: 'Plants popularly associated with cleaner indoor air. Their real gift is how good they make a room feel - ventilation still matters most.',
     feature: { species: 'peace-lily', pot: 'white' },
   },
   {
@@ -38,7 +38,7 @@ export const collections = [
     name: 'Statement Floor Plants',
     tag: 'Big impact',
     tagline: 'Tall, sculptural plants that anchor a room.',
-    description: 'Floor-standing plants with presence — from the fiddle-leaf fig to the bird of paradise.',
+    description: 'Floor-standing plants with presence - from the fiddle-leaf fig to the bird of paradise.',
     feature: { species: 'bird-of-paradise', pot: 'forest' },
   },
   {

@@ -32,7 +32,7 @@ export const AR_MODELS = {
 
 /**
  * Products that offer AR. `sample: true` means the product uses a representative model,
- * not a scan of that exact plant — the viewer says so.
+ * not a scan of that exact plant - the viewer says so.
  */
 export const AR_PRODUCTS = {
   // Tall, leafy floor plants

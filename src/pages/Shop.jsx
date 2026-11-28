@@ -32,7 +32,7 @@ export default function Shop() {
   }, [cat, q]);
 
   const title = q ? `Results for “${q}”` : cat ? cat.name : 'All Plants';
-  const blurb = q ? `${base.length} plant${base.length === 1 ? '' : 's'} match your search.` : cat ? cat.blurb : 'Hand-picked indoor plants, pots and planters — filtered by light, care level and pet safety.';
+  const blurb = q ? `${base.length} plant${base.length === 1 ? '' : 's'} match your search.` : cat ? cat.blurb : 'Hand-picked indoor plants, pots and planters - filtered by light, care level and pet safety.';
   usePageMeta(title, blurb);
   if (category && !cat) return <NotFound />;
 

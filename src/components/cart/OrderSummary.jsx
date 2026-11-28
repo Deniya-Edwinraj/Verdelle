@@ -15,7 +15,7 @@ export function CouponForm() {
     return (
       <div className="flex items-center justify-between rounded-full bg-mist px-4 py-2.5 text-sm text-forest">
         <span className="flex items-center gap-2">
-          <Tag size={14} /> <strong>{coupon}</strong> — {couponInfo.label}
+          <Tag size={14} /> <strong>{coupon}</strong> - {couponInfo.label}
         </span>
         <button onClick={removeCoupon} aria-label="Remove coupon" className="rounded-full p-1 hover:bg-white/60">
           <X size={14} />

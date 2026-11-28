@@ -10,7 +10,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 const ICONS = { home: Home, cake: Cake, heart: Heart, flower: Flower2, paw: PawPrint, briefcase: Briefcase };
 
 export default function Gifts() {
-  usePageMeta('Gift Shop', 'Plant gifts for every occasion — housewarming, birthdays, thank yous and more, with gift wrap and a handwritten note.');
+  usePageMeta('Gift Shop', 'Plant gifts for every occasion - housewarming, birthdays, thank yous and more, with gift wrap and a handwritten note.');
   const [params, setParams] = useSearchParams();
   const active = OCCASIONS.find((o) => o.key === params.get('for')) || OCCASIONS[0];
 
@@ -19,7 +19,7 @@ export default function Gifts() {
       <PageHero
         eyebrow="Gift shop"
         title="Gifts that keep growing"
-        subtitle="Thoughtful plants for every occasion — gift wrapped, with a handwritten note and delivered to their door."
+        subtitle="Thoughtful plants for every occasion - gift wrapped, with a handwritten note and delivered to their door."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Gifts' }]}
         plants={['anthurium', 'peace-lily']}
       />
@@ -111,7 +111,7 @@ export default function Gifts() {
               <p className="font-serif text-2xl text-ink">
                 Never miss a <em className="italic text-botanical">special day</em>
               </p>
-              <p className="mt-0.5 text-sm text-muted">Save birthdays and anniversaries — we’ll remind you a week before. Save 3 and earn 50 bonus leaves.</p>
+              <p className="mt-0.5 text-sm text-muted">Save birthdays and anniversaries - we’ll remind you a week before. Save 3 and earn 50 bonus leaves.</p>
             </div>
           </div>
           <Link to="/account/occasions" className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-botanical">
@@ -132,7 +132,7 @@ export default function Gifts() {
               <p className="mt-3 font-serif text-[30px] leading-tight text-white">
                 Not sure what <em className="italic text-sage-soft">they’d like?</em>
               </p>
-              <p className="mt-2 max-w-xs text-sm text-white/70">Send a digital gift card — emailed instantly or on the day you choose.</p>
+              <p className="mt-2 max-w-xs text-sm text-white/70">Send a digital gift card - emailed instantly or on the day you choose.</p>
             </div>
             <span className="hidden w-32 shrink-0 rotate-6 overflow-hidden rounded-xl shadow-float transition-transform duration-500 group-hover:rotate-0 sm:block">
               <GiftCardArt amount={50} design="sage" className="aspect-[1.6/1] w-full" />
@@ -151,7 +151,7 @@ export default function Gifts() {
             <p className="mt-3 font-serif text-[30px] leading-tight text-ink">
               Gift a <em className="italic text-botanical">plant subscription</em>
             </p>
-            <p className="mt-2 max-w-sm text-sm text-muted">A new plant on their doorstep every month or season — they’ll think of you every time.</p>
+            <p className="mt-2 max-w-sm text-sm text-muted">A new plant on their doorstep every month or season - they’ll think of you every time.</p>
           </div>
           <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-forest">
             Explore subscriptions <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />

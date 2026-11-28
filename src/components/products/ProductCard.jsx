@@ -25,7 +25,7 @@ export function useProductActions(product) {
     },
     toggleCompare: () => {
       const r = toggleCompare(product.id);
-      if (r === 'full') notify('You can compare up to 3 plants — remove one first', { type: 'info' });
+      if (r === 'full') notify('You can compare up to 3 plants - remove one first', { type: 'info' });
       else
         notify(r === 'added' ? `${product.name} added to compare` : 'Removed from compare', {
           type: 'info',

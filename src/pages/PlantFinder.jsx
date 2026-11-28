@@ -25,14 +25,14 @@ const QUESTIONS = [
     title: 'Do you share your home with pets?',
     hint: 'We’ll only suggest plants listed as non-toxic to cats and dogs.',
     options: [
-      { value: 'yes', label: 'Yes — cats or dogs', sub: 'Show pet-friendly plants only', icon: Dog },
+      { value: 'yes', label: 'Yes - cats or dogs', sub: 'Show pet-friendly plants only', icon: Dog },
       { value: 'no', label: 'No pets', sub: 'Show me everything', icon: Heart },
     ],
   },
   {
     key: 'care',
     title: 'How hands-on do you want to be?',
-    hint: 'Be honest — there’s a perfect plant for every routine.',
+    hint: 'Be honest - there’s a perfect plant for every routine.',
     options: [
       { value: 'forgetful', label: 'I often forget to water', sub: 'Tough, drought-tolerant plants', icon: CalendarClock },
       { value: 'weekly', label: 'A weekly check-in', sub: 'Easy to moderate care', icon: Droplets },
@@ -135,7 +135,7 @@ export default function PlantFinder() {
       <PageHero
         eyebrow="Plant Finder"
         title="Find your perfect plant"
-        subtitle="Four quick questions about your space and routine — we’ll match you with plants that will genuinely thrive."
+        subtitle="Four quick questions about your space and routine - we’ll match you with plants that will genuinely thrive."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Finder' }]}
         plants={['monstera', 'peace-lily']}
       />
@@ -259,7 +259,7 @@ export default function PlantFinder() {
                 ))}
               </ul>
             ) : (
-              <p className="rounded-[24px] bg-white p-8 text-center text-sm text-muted ring-1 ring-line/70">No exact matches — try a different light level or size.</p>
+              <p className="rounded-[24px] bg-white p-8 text-center text-sm text-muted ring-1 ring-line/70">No exact matches - try a different light level or size.</p>
             )}
 
             <div className="mt-12 flex flex-col items-start justify-between gap-5 rounded-[28px] bg-forest-900 p-7 text-white sm:flex-row sm:items-center md:p-9">

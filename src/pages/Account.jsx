@@ -301,7 +301,7 @@ function Subscriptions() {
               </p>
               <p>
                 <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-muted">Next box</span>
-                <span className="font-medium text-ink">{s.status === 'active' ? fmt(s.nextDelivery) : '—'}</span>
+                <span className="font-medium text-ink">{s.status === 'active' ? fmt(s.nextDelivery) : '-'}</span>
               </p>
               <p>
                 <span className="block text-[10px] font-semibold uppercase tracking-[0.18em] text-muted">Since</span>
@@ -386,7 +386,7 @@ function icsFor(o) {
     `DTSTART;VALUE=DATE:${day}`,
     'RRULE:FREQ=YEARLY',
     `SUMMARY:${o.name}’s ${o.type}`,
-    'DESCRIPTION:Send something green — verdelle gift shop',
+    'DESCRIPTION:Send something green - verdelle gift shop',
     'BEGIN:VALARM',
     'TRIGGER:-P7D',
     'ACTION:DISPLAY',
@@ -421,7 +421,7 @@ function Occasions() {
     setList(next);
     setAdding(false);
     setForm({ name: '', type: 'Birthday', relation: 'Friend', date: '' });
-    notify(next.length === 3 ? `Occasion saved — you’ve earned ${REWARDS.occasionBonus} bonus leaves!` : 'Occasion saved — we’ll remind you a week before');
+    notify(next.length === 3 ? `Occasion saved - you’ve earned ${REWARDS.occasionBonus} bonus leaves!` : 'Occasion saved - we’ll remind you a week before');
   };
 
   const input = 'h-12 w-full rounded-2xl bg-card/70 px-4 text-sm outline-none ring-1 ring-line/70 transition focus:bg-white focus:ring-2 focus:ring-botanical/40';
@@ -573,7 +573,7 @@ function Rewards() {
           <div className="h-2 overflow-hidden rounded-full bg-white/10">
             <div className="h-full rounded-full bg-gradient-to-r from-sage to-sage-soft" style={{ width: `${progress}%` }} />
           </div>
-          <p className="mt-2 text-xs text-white/60">{nextTier ? `${nextTier.min - earned} more leaves to reach ${nextTier.name}` : 'You’ve reached our top tier — thank you!'}</p>
+          <p className="mt-2 text-xs text-white/60">{nextTier ? `${nextTier.min - earned} more leaves to reach ${nextTier.name}` : 'You’ve reached our top tier - thank you!'}</p>
         </div>
       </div>
 
@@ -590,7 +590,7 @@ function Rewards() {
                   disabled={!can}
                   onClick={() => {
                     const c = redeem(r);
-                    if (c) notify(`Code ${c.code} created — use it at checkout`);
+                    if (c) notify(`Code ${c.code} created - use it at checkout`);
                   }}
                   className="mt-4 inline-flex h-10 w-full items-center justify-center rounded-full bg-forest text-xs font-semibold text-white transition hover:bg-botanical disabled:cursor-not-allowed disabled:bg-card disabled:text-muted"
                 >

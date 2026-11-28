@@ -8,7 +8,7 @@ const CartContext = createContext(null);
 
 const keyOf = (id, size, pot) => `${id}__${size}__${pot || ''}`;
 
-/** Unit price for a product/size/pot choice — the single source of truth for pricing. */
+/** Unit price for a product/size/pot choice - the single source of truth for pricing. */
 export function unitPriceFor(product, sizeLabel, potLabel) {
   const size = product.sizes.find((s) => s.label === sizeLabel) || product.sizes[0];
   const pot = product.potOptions.find((p) => p.label === potLabel);
@@ -21,7 +21,7 @@ export function unitPriceFor(product, sizeLabel, potLabel) {
 }
 
 export function CartProvider({ children }) {
-  // Stored shape: [{ key, id, size, pot, qty }] — prices are always re-derived from the catalogue.
+  // Stored shape: [{ key, id, size, pot, qty }] - prices are always re-derived from the catalogue.
   const [raw, setRaw] = useLocalStorage('gn_cart', []);
   const [coupon, setCoupon] = useLocalStorage('gn_coupon', null);
 

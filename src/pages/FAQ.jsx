@@ -18,12 +18,12 @@ const GROUPS = [
     title: 'Orders & delivery',
     icon: Truck,
     items: [
-      ['How long does delivery take?', `Plants are usually dispatched within 1–2 business days — orders placed before 2pm on a weekday often leave the same day. Standard delivery then takes 3–5 business days and express 1–2 business days. Each product page shows your estimated delivery dates.`],
+      ['How long does delivery take?', `Plants are usually dispatched within 1–2 business days - orders placed before 2pm on a weekday often leave the same day. Standard delivery then takes 3–5 business days and express 1–2 business days. Each product page shows your estimated delivery dates.`],
       ['Is delivery free?', `Standard delivery is free on orders over ${money(SITE.freeShippingThreshold)} after discounts. Otherwise it’s ${money(SITE.shipping.standard.price)}, and express is ${money(SITE.shipping.express.price)}.`],
       ['How are plants packed?', 'Soil is secured, leaves are supported and boxes are clearly marked as live plants. We use recyclable boxes and paper padding wherever possible.'],
       ['How do I track my order?', <>Use the order number from your confirmation email on our {L('/track-order', 'Track Order')} page to see where your plants are, from packing to your door.</>],
-      ['Can I send a plant as a gift?', `Yes — tick “This order is a gift” at checkout to add a message for the recipient. Gift wrap with a handwritten note is ${money(SITE.giftWrap.price)}.`],
-      ['Can I change or cancel my order?', <>Contact us as soon as possible via the {L('/contact', 'contact page')} — if it hasn’t been packed yet, we’ll update or cancel it.</>],
+      ['Can I send a plant as a gift?', `Yes - tick “This order is a gift” at checkout to add a message for the recipient. Gift wrap with a handwritten note is ${money(SITE.giftWrap.price)}.`],
+      ['Can I change or cancel my order?', <>Contact us as soon as possible via the {L('/contact', 'contact page')} - if it hasn’t been packed yet, we’ll update or cancel it.</>],
     ],
   },
   {
@@ -31,10 +31,10 @@ const GROUPS = [
     title: 'Plant care',
     icon: Sprout,
     items: [
-      ['My plant looks droopy after delivery — is it okay?', 'A little stress after travel is normal. Unbox it straight away, check the soil, water only if it’s dry and keep it out of harsh sun for a few days while it settles.'],
-      ['How often should I water?', <>It depends on light, season and pot. Our {L('/plant-care/watering-frequency', 'watering guide')} explains how to check the soil before you water — and every plant page can add a watering reminder to your calendar.</>],
-      ['Which plants are best for beginners?', <>Try our {L('/plant-finder', 'Plant Finder')} for a personal match, or browse {L('/shop/easy-care', 'Easy-Care')} plants — ZZ, pothos and snake plants are great starters.</>],
-      ['Do your pots have drainage?', <>Yes — all our {L('/shop/pots-and-planters', 'pots and planters')} have drainage holes to help prevent root rot.</>],
+      ['My plant looks droopy after delivery - is it okay?', 'A little stress after travel is normal. Unbox it straight away, check the soil, water only if it’s dry and keep it out of harsh sun for a few days while it settles.'],
+      ['How often should I water?', <>It depends on light, season and pot. Our {L('/plant-care/watering-frequency', 'watering guide')} explains how to check the soil before you water - and every plant page can add a watering reminder to your calendar.</>],
+      ['Which plants are best for beginners?', <>Try our {L('/plant-finder', 'Plant Finder')} for a personal match, or browse {L('/shop/easy-care', 'Easy-Care')} plants - ZZ, pothos and snake plants are great starters.</>],
+      ['Do your pots have drainage?', <>Yes - all our {L('/shop/pots-and-planters', 'pots and planters')} have drainage holes to help prevent root rot.</>],
     ],
   },
   {
@@ -44,7 +44,7 @@ const GROUPS = [
     items: [
       ['Which plants are safe for cats and dogs?', <>See our {L('/shop/pet-friendly', 'Pet-Friendly')} collection. We label every plant using ASPCA toxic and non-toxic listings.</>],
       ['What does “Pet safety: check before purchasing” mean?', 'We don’t have confirmed toxicity data for that plant, so please check with your vet before bringing it home.'],
-      ['My pet chewed a plant — what should I do?', 'Contact your vet or a pet poison helpline straight away, and keep the plant label handy so you can tell them exactly what it was.'],
+      ['My pet chewed a plant - what should I do?', 'Contact your vet or a pet poison helpline straight away, and keep the plant label handy so you can tell them exactly what it was.'],
     ],
   },
   {
@@ -53,9 +53,9 @@ const GROUPS = [
     icon: RotateCcw,
     items: [
       ['What if my plant arrives damaged or doesn’t settle in?', <>Every plant comes with our {SITE.guaranteeDays}-day guarantee. If it arrives damaged or struggles within {SITE.guaranteeDays} days of delivery despite proper care, send us a photo and we’ll replace it or refund you. See {L('/shipping-returns', 'Shipping & Returns')} for details.</>],
-      ['Can I return a pot or planter?', 'Yes — unused pots, planters and accessories can be returned within 30 days in their original condition.'],
-      ['A plant I want is sold out — can I be notified?', 'Yes. Open the plant’s page and leave your email under “Notify me when it’s back” — we’ll let you know as soon as healthy new stock is ready.'],
-      ['Do I need an account?', 'No — guest checkout is available. An account lets you save addresses, see past orders and keep a wishlist.'],
+      ['Can I return a pot or planter?', 'Yes - unused pots, planters and accessories can be returned within 30 days in their original condition.'],
+      ['A plant I want is sold out - can I be notified?', 'Yes. Open the plant’s page and leave your email under “Notify me when it’s back” - we’ll let you know as soon as healthy new stock is ready.'],
+      ['Do I need an account?', 'No - guest checkout is available. An account lets you save addresses, see past orders and keep a wishlist.'],
       ['Do you have any discount codes?', 'Join our newsletter for $5 off your first order, plus seasonal offers and care tips straight to your inbox.'],
     ],
   },
@@ -193,7 +193,7 @@ export default function FAQ() {
             <p className="mt-5 font-serif text-2xl text-ink">
               No answers for <em className="italic text-botanical">“{query}”</em>
             </p>
-            <p className="mt-2 text-sm text-muted">Try another word, or ask us directly — we’re happy to help.</p>
+            <p className="mt-2 text-sm text-muted">Try another word, or ask us directly - we’re happy to help.</p>
             <button onClick={() => { setQuery(''); setActive('all'); }} className="mt-6 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-forest transition hover:border-forest">
               Show all questions
             </button>
@@ -239,7 +239,7 @@ export default function FAQ() {
               <h2 className="mt-4 text-[30px] font-medium leading-tight tracking-tight text-white md:text-[40px]">
                 Still have <em className="font-normal italic text-sage-soft">questions?</em>
               </h2>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-white/70">Our plant team answers every message personally — usually within one business day. {SITE.hours}.</p>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-white/70">Our plant team answers every message personally - usually within one business day. {SITE.hours}.</p>
               <div className="mt-6 flex flex-wrap gap-2">
                 <a href={`mailto:${SITE.email}`} className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-medium text-white ring-1 ring-white/15 transition hover:bg-white/20">
                   <Mail size={14} className="text-sage-soft" /> {SITE.email}

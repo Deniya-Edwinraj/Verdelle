@@ -315,7 +315,7 @@ export default function OrderSuccess() {
                 <p className="font-serif text-2xl leading-tight text-white md:text-[28px]">
                   While you <em className="italic text-sage-soft">wait…</em>
                 </p>
-                <p className="mt-1.5 max-w-md text-sm text-white/70">Get ready for arrival day — our beginner’s guide covers unboxing, the right spot and first watering.</p>
+                <p className="mt-1.5 max-w-md text-sm text-white/70">Get ready for arrival day - our beginner’s guide covers unboxing, the right spot and first watering.</p>
               </div>
             </div>
             <Link

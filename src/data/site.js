@@ -1,4 +1,4 @@
-// Business details below are realistic demo values — replace with the client's real details before launch.
+// Business details below are realistic demo values - replace with the client's real details before launch.
 export const SITE = {
   name: 'Verdelle',
   tagline: 'Bringing nature home, one plant at a time.',
@@ -29,7 +29,7 @@ export const SITE = {
     standard: { label: 'Standard delivery (3–5 business days)', price: 7.95 },
     express: { label: 'Express delivery (1–2 business days)', price: 16.95 },
   },
-  // Demo coupons — validate server-side in production.
+  // Demo coupons - validate server-side in production.
   coupons: {
     GREEN10: { type: 'percent', value: 10, label: '10% off your order' },
     WELCOME5: { type: 'fixed', value: 5, label: '$5 off your order' },
@@ -61,8 +61,8 @@ export const CARE_MENU = [
 
 export const GIFT_MENU = [
   { label: 'Gift Shop', to: '/gifts', icon: 'gift', desc: 'Plants for every occasion' },
-  { label: 'Gift Cards', to: '/gift-cards', icon: 'card', desc: 'Let them choose — emailed instantly' },
-  { label: 'Letterbox Plants', to: '/shop/letterbox', icon: 'mail', desc: 'Fits through the door — no one needs to be home' },
+  { label: 'Gift Cards', to: '/gift-cards', icon: 'card', desc: 'Let them choose - emailed instantly' },
+  { label: 'Letterbox Plants', to: '/shop/letterbox', icon: 'mail', desc: 'Fits through the door - no one needs to be home' },
   { label: 'Plant Subscription', to: '/subscription', icon: 'repeat', desc: 'A new plant delivered on repeat' },
   { label: 'Verdelle Leaves', to: '/rewards', icon: 'leaf', desc: 'Earn rewards on every order' },
   { label: 'Refer a Friend', to: '/refer', icon: 'users', desc: 'Give $10, get 100 leaves' },

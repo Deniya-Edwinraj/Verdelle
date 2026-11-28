@@ -3,7 +3,7 @@ import { Hero, BenefitsAroundPlant, CollectionFeatureBanner, FavoritePlants, Sal
 import ARShowcase from '../components/home/ARShowcase';
 
 export default function Home() {
-  usePageMeta(null, 'Verdelle — discover beautiful indoor plants, pots and plant-care supplies, delivered with care.');
+  usePageMeta(null, 'Verdelle - discover beautiful indoor plants, pots and plant-care supplies, delivered with care.');
   return (
     <>
       <Hero />

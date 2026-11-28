@@ -29,7 +29,7 @@ export default function Contact() {
   const { register, handleSubmit, reset, setValue, formState: { errors, isSubmitting } } = useForm({ resolver: zodResolver(schema), defaultValues: { subject: '' } });
 
   const onSubmit = async (d) => {
-    await new Promise((r) => setTimeout(r, 600)); // DEMO — connect to your helpdesk or email API
+    await new Promise((r) => setTimeout(r, 600)); // DEMO - connect to your helpdesk or email API
     setSent(d.name.split(' ')[0]);
     reset();
   };
@@ -101,8 +101,8 @@ export default function Contact() {
                 defaultOpen={-1}
                 items={[
                   { title: 'How are plants packed?', content: <p>Soil is secured, leaves are supported and boxes are marked “live plant”.</p> },
-                  { title: 'What if my plant arrives damaged?', content: <p>Every plant is covered by our {SITE.guaranteeDays}-day guarantee — send us a photo and we’ll arrange a replacement or refund.</p> },
-                  { title: 'Are your plants pet-safe?', content: <p>Each plant shows its pet-safety status. Many popular plants are toxic to pets — check before buying.</p> },
+                  { title: 'What if my plant arrives damaged?', content: <p>Every plant is covered by our {SITE.guaranteeDays}-day guarantee - send us a photo and we’ll arrange a replacement or refund.</p> },
+                  { title: 'Are your plants pet-safe?', content: <p>Each plant shows its pet-safety status. Many popular plants are toxic to pets - check before buying.</p> },
                 ]}
               />
               <Link to="/faq" className="mt-4 inline-block text-sm font-medium text-forest underline">See all FAQs</Link>

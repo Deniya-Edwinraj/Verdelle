@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'Verdelle — Indoor Plants Delivered';
+const DEFAULT_TITLE = 'Verdelle - Indoor Plants Delivered';
 
 function setMeta(attr, key, content) {
   if (!content) return;

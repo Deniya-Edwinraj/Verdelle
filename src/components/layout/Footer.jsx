@@ -58,7 +58,7 @@ export default function Footer() {
         <div className="lg:row-span-2">
           <Logo light variant="full" className="h-24" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
-            Helping you create a greener, calmer space — delivering hand-picked indoor plants with care and expertise.
+            Helping you create a greener, calmer space - delivering hand-picked indoor plants with care and expertise.
           </p>
           <ul className="mt-5 space-y-2.5 text-sm text-white/80">
             <li>
@@ -91,7 +91,7 @@ export default function Footer() {
         ))}
         <section aria-labelledby="footer-nl-title" className="rounded-2xl border border-white/15 bg-white/[0.06] p-5 backdrop-blur-sm md:col-span-2 lg:self-start">
           <h2 id="footer-nl-title" className="font-serif text-xl text-white">Join our newsletter</h2>
-          <p className="mt-1.5 text-sm text-white/75">Care tips, new arrivals and members-only offers — straight to your inbox.</p>
+          <p className="mt-1.5 text-sm text-white/75">Care tips, new arrivals and members-only offers - straight to your inbox.</p>
           <div className="mt-4">
             <NewsletterForm variant="footer" />
           </div>

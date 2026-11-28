@@ -27,7 +27,7 @@ export default function Cart() {
       <PageHero
         eyebrow="Your basket"
         title="Your Cart"
-        subtitle={count ? `${count} item${count > 1 ? 's' : ''} ready to find a new home.` : 'Nothing here yet — let’s find your next green companion.'}
+        subtitle={count ? `${count} item${count > 1 ? 's' : ''} ready to find a new home.` : 'Nothing here yet - let’s find your next green companion.'}
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Cart' }]}
         plants={['snake', 'pothos']}
       />

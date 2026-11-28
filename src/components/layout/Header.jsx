@@ -101,7 +101,7 @@ export default function Header() {
       <div className="bg-forest text-white">
         <div className="container flex h-9 items-center justify-center gap-4 text-xs sm:justify-between">
           <p className="truncate text-white/90">
-            Welcome to {SITE.name} — <span className="hidden md:inline">free delivery on orders over {money(SITE.freeShippingThreshold)}</span>
+            Welcome to {SITE.name} - <span className="hidden md:inline">free delivery on orders over {money(SITE.freeShippingThreshold)}</span>
             <span className="md:hidden">bring nature home</span>
           </p>
           <div className="hidden items-center gap-5 sm:flex">

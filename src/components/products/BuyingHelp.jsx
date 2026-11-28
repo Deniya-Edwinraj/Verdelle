@@ -59,7 +59,7 @@ export function SizeGuide({ product }) {
             <h2 id="size-guide-title" className="mt-1 text-[26px] font-medium tracking-tight">
               How big is <em className="font-normal italic text-botanical">{product.name}?</em>
             </h2>
-            <p className="mt-1 text-sm text-muted">Heights include the pot and are approximate — every plant is unique.</p>
+            <p className="mt-1 text-sm text-muted">Heights include the pot and are approximate - every plant is unique.</p>
 
             <svg viewBox="0 0 520 250" className="mt-6 w-full" role="img" aria-label={`Size comparison of ${product.name} sizes next to a 170 cm person`}>
               {[0, 50, 100, 150, 200].map((cm) => (

@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext } from 'react';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 
 /**
- * DEMO ONLY — there is no authentication backend.
+ * DEMO ONLY - there is no authentication backend.
  * Profiles live in this browser's localStorage, passwords are never stored,
  * and "signing in" simply loads the local demo profile. Replace these functions
  * with calls to a real auth API before launch.
@@ -37,7 +37,7 @@ export function AuthProvider({ children }) {
   );
   const removeAddress = useCallback((id) => setAddresses((cur) => cur.filter((a) => a.id !== id)), [setAddresses]);
 
-  // Orders contain no payment details — only items, totals and shipping info.
+  // Orders contain no payment details - only items, totals and shipping info.
   const addOrder = useCallback((order) => setOrders((cur) => [order, ...cur]), [setOrders]);
 
   return (

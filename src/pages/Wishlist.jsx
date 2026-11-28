@@ -30,7 +30,7 @@ export default function Wishlist() {
       <PageHero
         eyebrow="Saved for later"
         title="Your Wishlist"
-        subtitle={items.length ? `${items.length} plant${items.length > 1 ? 's' : ''} you’ve fallen for — ready whenever you are.` : 'A little corner for the plants you love.'}
+        subtitle={items.length ? `${items.length} plant${items.length > 1 ? 's' : ''} you’ve fallen for - ready whenever you are.` : 'A little corner for the plants you love.'}
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Wishlist' }]}
         plants={['peace-lily', 'monstera']}
       />
@@ -89,7 +89,7 @@ export default function Wishlist() {
             </div>
             {available.length < items.length && (
               <p className="text-sm text-muted">
-                {items.length - available.length} sold out — we’ll keep {items.length - available.length > 1 ? 'them' : 'it'} here for you.
+                {items.length - available.length} sold out - we’ll keep {items.length - available.length > 1 ? 'them' : 'it'} here for you.
               </p>
             )}
           </div>

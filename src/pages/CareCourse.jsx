@@ -7,7 +7,7 @@ import { useLocalStorage } from '../hooks/useLocalStorage';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function CareCourse() {
-  usePageMeta('Free Plant Care Course', 'A free 5-day email course for new plant parents — light, watering, problems and growing your jungle.');
+  usePageMeta('Free Plant Care Course', 'A free 5-day email course for new plant parents - light, watering, problems and growing your jungle.');
   const [enrolled, setEnrolled] = useLocalStorage('gn_course', []);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -76,7 +76,7 @@ export default function CareCourse() {
       <PageHero
         eyebrow="Free email course"
         title="Plant Parenting 101"
-        subtitle="Five days, five short lessons — everything you need to keep your first plants happy and thriving."
+        subtitle="Five days, five short lessons - everything you need to keep your first plants happy and thriving."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Care', to: '/plant-care' }, { label: 'Free course' }]}
         plants={['pothos', 'spider']}
       />
@@ -127,7 +127,7 @@ export default function CareCourse() {
               </span>
               <div>
                 <p className="font-semibold text-ink">Graduation gift</p>
-                <p className="mt-1 text-sm text-muted">Finish the course and we’ll send you 10% off your next plant — plus a printable care cheat sheet.</p>
+                <p className="mt-1 text-sm text-muted">Finish the course and we’ll send you 10% off your next plant - plus a printable care cheat sheet.</p>
                 <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-forest">
                   {['Beginner friendly', 'No jargon', 'Works for any plant'].map((t) => (
                     <li key={t} className="flex items-center gap-1.5">

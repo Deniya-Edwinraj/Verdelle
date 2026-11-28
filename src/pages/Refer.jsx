@@ -44,7 +44,7 @@ export default function Refer() {
   };
   const share = async () => {
     try {
-      if (navigator.share) await navigator.share({ title: `${SITE.name} — $10 off`, text: shareText, url: link });
+      if (navigator.share) await navigator.share({ title: `${SITE.name} - $10 off`, text: shareText, url: link });
       else copy();
     } catch {
       /* cancelled */
@@ -56,7 +56,7 @@ export default function Refer() {
       <PageHero
         eyebrow="Refer a friend"
         title="Share the plant love"
-        subtitle={`Give your friends ${offer ? `$${offer.value}` : '$10'} off their first order — and earn ${REFERRER_LEAVES} ${REWARDS.name} when they shop.`}
+        subtitle={`Give your friends ${offer ? `$${offer.value}` : '$10'} off their first order - and earn ${REFERRER_LEAVES} ${REWARDS.name} when they shop.`}
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Refer a friend' }]}
         plants={['pothos', 'peace-lily']}
       />
@@ -142,7 +142,7 @@ export default function Refer() {
                 </button>
               </div>
               <p className="mt-6 flex items-center gap-2 rounded-2xl bg-card/60 px-4 py-3 text-sm text-muted">
-                <Users size={15} className="text-botanical" /> Your code <strong className="text-ink">{code}</strong> — leaves are added once a friend’s first order ships.
+                <Users size={15} className="text-botanical" /> Your code <strong className="text-ink">{code}</strong> - leaves are added once a friend’s first order ships.
               </p>
             </div>
           ) : (
@@ -150,7 +150,7 @@ export default function Refer() {
               <p className="font-serif text-2xl text-ink">
                 Sign in to get your <em className="italic text-botanical">referral link</em>
               </p>
-              <p className="mt-1 text-sm text-muted">It only takes a minute — and you’ll get {REWARDS.welcome} welcome leaves too.</p>
+              <p className="mt-1 text-sm text-muted">It only takes a minute - and you’ll get {REWARDS.welcome} welcome leaves too.</p>
               <div className="mt-5 flex flex-col gap-2 sm:flex-row">
                 <Link to="/register" className="inline-flex items-center justify-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-botanical">
                   <UserPlus size={15} /> Create account

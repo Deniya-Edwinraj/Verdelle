@@ -170,7 +170,7 @@ export default function Login() {
           <div className="mt-1.5 flex justify-end">
             <button
               type="button"
-              onClick={() => notify('Password reset requires an auth backend — coming soon.', { type: 'info' })}
+              onClick={() => notify('Password reset requires an auth backend - coming soon.', { type: 'info' })}
               className="text-xs font-medium text-botanical transition hover:text-forest hover:underline"
             >
               Forgot password?

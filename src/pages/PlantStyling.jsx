@@ -97,7 +97,7 @@ export default function PlantStyling() {
     const req = { id: `ST-${Date.now().toString().slice(-6)}`, kind, room, light, budget, style, photos, ...form, date: new Date().toISOString() };
     setRequests((cur) => [req, ...cur]);
     setSent(req);
-    notify('Styling request sent — we’ll be in touch soon');
+    notify('Styling request sent - we’ll be in touch soon');
   };
 
   const input = 'h-12 w-full rounded-2xl bg-card/70 px-4 text-sm outline-none ring-1 ring-line/70 transition focus:bg-white focus:ring-2 focus:ring-botanical/40';
@@ -108,7 +108,7 @@ export default function PlantStyling() {
       <PageHero
         eyebrow="Plant styling"
         title="Styled by plant people"
-        subtitle="Send us a photo of your space and our stylists will recommend the right plants and planters — free for homes, tailored for businesses."
+        subtitle="Send us a photo of your space and our stylists will recommend the right plants and planters - free for homes, tailored for businesses."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Care', to: '/plant-care' }, { label: 'Plant styling' }]}
         plants={['bird-of-paradise', 'monstera']}
       />
@@ -296,7 +296,7 @@ export default function PlantStyling() {
                   <Send size={15} /> {kind === 'home' ? 'Get my free plant plan' : 'Request a business consultation'}
                 </button>
                 <p className="flex items-center justify-center gap-2 text-xs text-muted">
-                  <Palette size={13} className="text-botanical" /> No obligation — just good plant advice.
+                  <Palette size={13} className="text-botanical" /> No obligation - just good plant advice.
                 </p>
               </form>
             )}

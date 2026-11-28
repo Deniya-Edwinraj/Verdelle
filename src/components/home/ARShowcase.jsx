@@ -10,7 +10,7 @@ import { AR_PRODUCTS } from '../../data/ar';
 const STEPS = [
   [Hand, 'Pick a plant', 'Open any plant with the AR badge.'],
   [ScanLine, 'Tap “View in your room”', 'Point your phone at the floor.'],
-  [Footprints, 'Walk around it', 'True to size — move it, turn it, compare spots.'],
+  [Footprints, 'Walk around it', 'True to size - move it, turn it, compare spots.'],
 ];
 
 const HERO_SLUG = 'monstera-deliciosa';
@@ -23,10 +23,10 @@ function QR({ url }) {
       .then(setSrc)
       .catch(() => {});
   }, [url]);
-  return src ? <img src={src} alt="QR code — open the Monstera in AR on your phone" className="h-24 w-24 rounded-xl bg-white p-1" /> : <span className="block h-24 w-24 rounded-xl bg-white/10" />;
+  return src ? <img src={src} alt="QR code - open the Monstera in AR on your phone" className="h-24 w-24 rounded-xl bg-white p-1" /> : <span className="block h-24 w-24 rounded-xl bg-white/10" />;
 }
 
-/* "View in your room" — augmented-reality showcase on the home page. */
+/* "View in your room" - augmented-reality showcase on the home page. */
 export default function ARShowcase() {
   const total = Object.keys(AR_PRODUCTS).length;
   const plants = STRIP.filter((s) => AR_PRODUCTS[s]).map(getProduct).filter(Boolean);
@@ -57,7 +57,7 @@ export default function ARShowcase() {
                 See it in your room <em className="font-serif font-normal italic text-sage-soft">before</em> it arrives
               </h2>
               <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-white/70">
-                Not sure a floor plant will fit that corner? Place it life-size in your space with your phone’s camera — no app to download.
+                Not sure a floor plant will fit that corner? Place it life-size in your space with your phone’s camera - no app to download.
               </p>
 
               <ol className="mt-8 grid gap-3 sm:grid-cols-3">

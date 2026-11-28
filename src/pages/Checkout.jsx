@@ -223,7 +223,7 @@ export default function Checkout() {
               {/* Delivery date */}
               <div className="mt-5 rounded-2xl border border-line p-4">
                 <p className="text-sm font-medium">Choose your delivery date</p>
-                <p className="text-xs text-muted">Perfect for birthdays and special occasions — we’ll aim to arrive on the day you pick.</p>
+                <p className="text-xs text-muted">Perfect for birthdays and special occasions - we’ll aim to arrive on the day you pick.</p>
                 <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto pb-1" role="radiogroup" aria-label="Delivery date">
                   {dateOptions.map((iso, i) => {
                     const d = new Date(iso + 'T12:00:00');
@@ -296,7 +296,7 @@ export default function Checkout() {
                   <p className="flex items-center gap-2 font-medium text-ink">
                     <Lock size={14} /> Secure payment field
                   </p>
-                  <p className="mt-1">Your card details are entered on our payment provider’s secure, encrypted form — they never touch our servers.</p>
+                  <p className="mt-1">Your card details are entered on our payment provider’s secure, encrypted form - they never touch our servers.</p>
                 </div>
               )}
             </Section>

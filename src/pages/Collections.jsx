@@ -6,7 +6,7 @@ import { PageHero } from '../components/ui';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function Collections() {
-  usePageMeta('Collections', 'Shop Verdelle collections — low-maintenance greens, low-light plants, statement floor plants, pet-friendly picks and more.');
+  usePageMeta('Collections', 'Shop Verdelle collections - low-maintenance greens, low-light plants, statement floor plants, pet-friendly picks and more.');
   return (
     <>
       <PageHero eyebrow="Curated for you" title="Plant Collections" subtitle="Thoughtfully grouped plants for every room, routine and level of experience." crumbs={[{ label: 'Home', to: '/' }, { label: 'Collections' }]} plants={['bird-of-paradise', 'peace-lily']} />
@@ -25,7 +25,7 @@ export default function Collections() {
               </h2>
             </div>
             <p className="text-[15px] leading-relaxed text-muted md:col-span-5 md:pb-2">
-              Whether you’re after something forgiving, sun-loving or simply striking — start with a collection made for the way you live.
+              Whether you’re after something forgiving, sun-loving or simply striking - start with a collection made for the way you live.
             </p>
           </div>
 

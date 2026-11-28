@@ -23,9 +23,9 @@ import { usePageMeta } from '../hooks/usePageMeta';
 import NotFound from './NotFound';
 
 const STOCK = {
-  'in-stock': { label: 'In stock — ready to ship', cls: 'text-botanical', dot: 'bg-botanical' },
-  'low-stock': { label: 'Only a few left — order soon', cls: 'text-clay', dot: 'bg-clay' },
-  'out-of-stock': { label: 'Sold out — new stock is growing', cls: 'text-muted', dot: 'bg-muted' },
+  'in-stock': { label: 'In stock - ready to ship', cls: 'text-botanical', dot: 'bg-botanical' },
+  'low-stock': { label: 'Only a few left - order soon', cls: 'text-clay', dot: 'bg-clay' },
+  'out-of-stock': { label: 'Sold out - new stock is growing', cls: 'text-muted', dot: 'bg-muted' },
 };
 
 function Eyebrow({ children }) {
@@ -141,7 +141,7 @@ export default function ProductDetails() {
     'Care guide': (
       <div className="space-y-5">
         <CareGrid p={product} />
-        <p className="text-sm leading-relaxed text-muted">Care needs vary with your climate, soil, pot and the season — treat these as starting points and adjust to what your plant tells you.</p>
+        <p className="text-sm leading-relaxed text-muted">Care needs vary with your climate, soil, pot and the season - treat these as starting points and adjust to what your plant tells you.</p>
         <div className="grid gap-4 md:grid-cols-2">
           <CareReminder product={product} />
           {guide && (
@@ -199,7 +199,7 @@ export default function ProductDetails() {
       <div className="grid gap-3 md:grid-cols-3">
         {[
           [Package, 'Packed with care', product.shipping],
-          [Truck, 'Delivery', `Standard ${money(SITE.shipping.standard.price)} — free on orders over ${money(SITE.freeShippingThreshold)}. Express ${money(SITE.shipping.express.price)}.`],
+          [Truck, 'Delivery', `Standard ${money(SITE.shipping.standard.price)} - free on orders over ${money(SITE.freeShippingThreshold)}. Express ${money(SITE.shipping.express.price)}.`],
           [
             RotateCcw,
             isPlant ? `${SITE.guaranteeDays}-day plant guarantee` : '30-day returns',
@@ -269,7 +269,7 @@ export default function ProductDetails() {
                       <span className="text-xs text-muted">({product.reviewCount} reviews)</span>
                     </>
                   ) : (
-                    <span className="text-xs font-medium text-muted">No reviews yet — be the first</span>
+                    <span className="text-xs font-medium text-muted">No reviews yet - be the first</span>
                   )}
                 </button>
                 {isPlant && (
@@ -396,7 +396,7 @@ export default function ProductDetails() {
                 <ul className="mt-3 grid gap-2 text-sm text-ink/80 sm:grid-cols-2">
                   {(isPlant
                     ? [`One ${product.name} (${size})`, pot && pot !== product.potOptions[0].label ? `${pot}, packed separately` : 'Nursery grow pot', 'A printed care card', 'Recyclable, plastic-light packaging']
-                    : [`${product.name} — ${size}`, 'Drainage hole and saucer', 'Recycled paper padding']
+                    : [`${product.name} - ${size}`, 'Drainage hole and saucer', 'Recycled paper padding']
                   )
                     .filter(Boolean)
                     .map((t) => (

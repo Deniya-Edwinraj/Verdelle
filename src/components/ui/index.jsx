@@ -22,7 +22,7 @@ export function LeafMark({ className = 'h-7 w-7', light = false }) {
  */
 export function Logo({ light = false, variant = 'nav', className = 'h-12' }) {
   return (
-    <Link to="/" className="inline-flex shrink-0 items-center" aria-label="Verdelle — home">
+    <Link to="/" className="inline-flex shrink-0 items-center" aria-label="Verdelle - home">
       <img
         src={variant === 'full' ? logoFull : logoNav}
         alt="Verdelle"

@@ -56,7 +56,7 @@ export default function NotFound() {
           This page needs a little more <em className="font-normal italic text-sage-soft">light</em>
         </h1>
         <p className="mt-4 max-w-md text-[15px] leading-relaxed text-white/70 motion-safe:animate-fade-up" style={{ animationDelay: '160ms' }}>
-          We couldn’t find <span className="break-all rounded-md bg-white/10 px-1.5 py-0.5 font-mono text-xs text-white/85">{pathname}</span>. It may have been moved — or it never sprouted.
+          We couldn’t find <span className="break-all rounded-md bg-white/10 px-1.5 py-0.5 font-mono text-xs text-white/85">{pathname}</span>. It may have been moved - or it never sprouted.
         </p>
 
         {/* Search */}

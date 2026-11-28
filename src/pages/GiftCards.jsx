@@ -11,7 +11,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 const today = () => new Date().toISOString().slice(0, 10);
 
 export default function GiftCards() {
-  usePageMeta('Gift Cards', 'Give the gift of green — Verdelle digital gift cards, emailed instantly or on the date you choose.');
+  usePageMeta('Gift Cards', 'Give the gift of green - Verdelle digital gift cards, emailed instantly or on the date you choose.');
   const { addGiftCard } = useCart();
   const { openCart } = useUI();
   const [amount, setAmount] = useState(50);
@@ -36,7 +36,7 @@ export default function GiftCards() {
     setErrors(errs);
     if (Object.keys(errs).length) return;
     const amt = Math.round(value);
-    addGiftCard({ amount: amt, design, to: to.trim(), email: email.trim().toLowerCase(), message: [message.trim(), from.trim() && `— ${from.trim()}`].filter(Boolean).join(' '), sendOn });
+    addGiftCard({ amount: amt, design, to: to.trim(), email: email.trim().toLowerCase(), message: [message.trim(), from.trim() && `- ${from.trim()}`].filter(Boolean).join(' '), sendOn });
     openCart({ product: giftCardProduct(amt, design), size: `$${amt}`, pot: null, qty: 1 });
     setTo('');
     setEmail('');
@@ -52,7 +52,7 @@ export default function GiftCards() {
       <PageHero
         eyebrow="The gift of green"
         title="Verdelle Gift Cards"
-        subtitle="Let them choose their perfect plant. Emailed instantly — or on the date you choose."
+        subtitle="Let them choose their perfect plant. Emailed instantly - or on the date you choose."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Gifts', to: '/gifts' }, { label: 'Gift cards' }]}
         plants={['peace-lily', 'calathea']}
       />
@@ -71,7 +71,7 @@ export default function GiftCards() {
                   For <em className="italic text-botanical">{to || 'someone special'}</em>
                 </p>
                 <p className="mt-1 min-h-[2.5rem] text-sm italic leading-relaxed text-ink/70">{message ? `“${message}”` : '“Your message will appear here.”'}</p>
-                {from && <p className="mt-1 text-sm text-muted">— {from}</p>}
+                {from && <p className="mt-1 text-sm text-muted">- {from}</p>}
                 <p className="mt-3 flex items-center gap-2 border-t border-line pt-3 text-xs text-muted">
                   <Send size={13} className="text-botanical" />
                   {sendOn === today() ? 'Sent today' : `Sent on ${new Date(sendOn + 'T09:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })}`} to {email || 'their inbox'}
@@ -222,7 +222,7 @@ export default function GiftCards() {
             <p className="font-serif text-2xl text-white">
               Prefer to send a <em className="italic text-sage-soft">real plant?</em>
             </p>
-            <p className="mt-1 text-sm text-white/70">Browse our gift shop by occasion — with gift wrap and a handwritten note.</p>
+            <p className="mt-1 text-sm text-white/70">Browse our gift shop by occasion - with gift wrap and a handwritten note.</p>
           </div>
           <Link to="/gifts" className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-forest transition hover:bg-mist">
             Visit the gift shop <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />

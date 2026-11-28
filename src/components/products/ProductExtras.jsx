@@ -149,7 +149,7 @@ export function CareReminder({ product }) {
   start.setHours(9, 0, 0, 0);
   const end = new Date(start.getTime() + 15 * 60000);
   const title = `Check & water your ${product.name}`;
-  const details = `Push a finger into the soil — water only if the top few centimetres feel dry. Care guide: ${window.location.origin}/product/${product.slug}`;
+  const details = `Push a finger into the soil - water only if the top few centimetres feel dry. Care guide: ${window.location.origin}/product/${product.slug}`;
   const rrule = `RRULE:FREQ=DAILY;INTERVAL=${days};COUNT=26`;
 
   const download = () => {
@@ -192,7 +192,7 @@ export function CareReminder({ product }) {
         <div>
           <p className="font-semibold text-ink">Never forget to water</p>
           <p className="mt-0.5 text-sm text-muted">
-            Add a reminder to check your {product.name} every <strong className="text-ink">{days} days</strong> — adjust it as you learn your plant.
+            Add a reminder to check your {product.name} every <strong className="text-ink">{days} days</strong> - adjust it as you learn your plant.
           </p>
         </div>
       </div>
@@ -388,7 +388,7 @@ export function ReviewsPanel({ product, seeded }) {
       setPhoto(await shrinkImage(f));
       setError('');
     } catch {
-      setError('We couldn’t read that image — try another one');
+      setError('We couldn’t read that image - try another one');
     }
   };
 
@@ -396,7 +396,7 @@ export function ReviewsPanel({ product, seeded }) {
     e.preventDefault();
     if (!rating) return setError('Please choose a star rating');
     if (name.trim().length < 2) return setError('Please add your name');
-    if (body.trim().length < 10) return setError('Tell us a little more — at least 10 characters');
+    if (body.trim().length < 10) return setError('Tell us a little more - at least 10 characters');
     const review = { id: `u-${Date.now()}`, rating, name: name.trim(), title: title.trim(), body: body.trim(), photo, date: new Date().toISOString(), mine: true };
     setAll((cur) => ({ ...cur, [product.id]: [review, ...(cur[product.id] || [])] }));
     setOpen(false);
@@ -406,7 +406,7 @@ export function ReviewsPanel({ product, seeded }) {
     setBody('');
     setPhoto(null);
     setError('');
-    notify('Thank you — your review has been posted');
+    notify('Thank you - your review has been posted');
   };
 
   return (
@@ -414,7 +414,7 @@ export function ReviewsPanel({ product, seeded }) {
       {/* Summary */}
       <div className="grid gap-6 rounded-2xl bg-card/60 p-5 sm:grid-cols-[auto_1fr_auto] sm:items-center">
         <div>
-          <span className="font-serif text-5xl font-semibold leading-none text-forest">{count ? avg.toFixed(1) : '—'}</span>
+          <span className="font-serif text-5xl font-semibold leading-none text-forest">{count ? avg.toFixed(1) : '-'}</span>
           <RatingStars rating={avg} size={15} className="mt-2" />
           <p className="mt-1 text-xs text-muted">{count} reviews</p>
         </div>

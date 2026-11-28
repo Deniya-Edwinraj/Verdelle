@@ -80,7 +80,7 @@ export default function Rewards() {
           {[
             [UserPlus, 'Join', `Create a free account and get ${REWARDS.welcome} welcome leaves.`],
             [ShoppingBag, 'Earn', `Collect ${REWARDS.perDollar} leaf for every $1 you spend on plants and pots.`],
-            [Gift, 'Redeem', `Swap leaves for discounts — from ${money(REWARDS.redeem[0].value)} off at ${REWARDS.redeem[0].leaves} leaves.`],
+            [Gift, 'Redeem', `Swap leaves for discounts - from ${money(REWARDS.redeem[0].value)} off at ${REWARDS.redeem[0].leaves} leaves.`],
           ].map(([Icon, t, b], i) => (
             <li key={t} className="relative rounded-[24px] bg-white p-6 shadow-soft ring-1 ring-line/70">
               <span className="absolute right-6 top-6 font-serif text-3xl italic text-sage-soft">0{i + 1}</span>

@@ -9,7 +9,7 @@ export const careGuides = [
     difficulty: 'Beginner',
     minutes: 6,
     image: 'beginner',
-    summary: 'The five habits that keep almost any houseplant happy — light, water, drainage, a little food and a lot of observation.',
+    summary: 'The five habits that keep almost any houseplant happy - light, water, drainage, a little food and a lot of observation.',
     intro: 'Most houseplant problems come down to a mismatch between the plant and its spot. Start with easy-care plants and a few simple habits.',
     steps: [
       ['Match the plant to the light', 'Notice how bright the spot is through the day before choosing a plant. Low-light tolerant plants still need some daylight.'],
@@ -36,7 +36,7 @@ export const careGuides = [
       ['Adjust for the season', 'Most plants need noticeably less water in winter when growth slows.'],
       ['Mind the pot', 'Terracotta dries faster than plastic or glazed ceramic.'],
     ],
-    tips: ['Room-temperature water is gentler on roots.', 'Wilting can mean too dry or too wet — always check the soil.'],
+    tips: ['Room-temperature water is gentler on roots.', 'Wilting can mean too dry or too wet - always check the soil.'],
     related: ['peace-lily', 'boston-fern', 'calathea'],
   },
   {
@@ -46,7 +46,7 @@ export const careGuides = [
     difficulty: 'Beginner',
     minutes: 5,
     image: 'light',
-    summary: 'What “bright indirect light” really means — and how to find it in your home.',
+    summary: 'What “bright indirect light” really means - and how to find it in your home.',
     intro: 'Light is a plant’s food source. Understanding the difference between direct sun and bright, filtered light solves many problems.',
     steps: [
       ['Direct light', 'Sun hits the leaves directly, often through south- or west-facing windows. Suits succulents, aloe and jade.'],
@@ -90,7 +90,7 @@ export const careGuides = [
       ['Think about nutrients', 'Plants that haven’t been fed or repotted in a long time may show general yellowing.'],
       ['Look for pests', 'Check leaf undersides for tiny insects or webbing.'],
     ],
-    tips: ['Remove fully yellow leaves — they won’t turn green again.'],
+    tips: ['Remove fully yellow leaves - they won’t turn green again.'],
     related: ['chinese-evergreen', 'dracaena', 'pothos'],
   },
   {
@@ -101,7 +101,7 @@ export const careGuides = [
     minutes: 6,
     image: 'lowlight',
     summary: 'How to spot root rot early, and the steps that give your plant the best chance of recovery.',
-    intro: 'Root rot is usually caused by soil staying wet for too long. Prevention — drainage and careful watering — is far easier than cure.',
+    intro: 'Root rot is usually caused by soil staying wet for too long. Prevention - drainage and careful watering - is far easier than cure.',
     steps: [
       ['Spot the symptoms', 'Wilting despite wet soil, yellowing, a sour smell or mushy stems at the base.'],
       ['Inspect the roots', 'Healthy roots are firm and pale; rotten roots are brown, soft and may slough off.'],
@@ -122,11 +122,11 @@ export const careGuides = [
     intro: 'Pruning removes tired growth and encourages many plants to branch, especially in spring and summer.',
     steps: [
       ['Use clean, sharp tools', 'Clean scissors or pruners reduce the risk of spreading disease.'],
-      ['Cut above a node', 'Snip just above a leaf node — new growth often emerges there.'],
+      ['Cut above a node', 'Snip just above a leaf node - new growth often emerges there.'],
       ['Remove no more than a third', 'Heavy pruning can stress the plant.'],
       ['Wear gloves for sap', 'Plants like rubber plants and ficus release a milky sap that can irritate skin.'],
     ],
-    tips: ['Many cuttings can be propagated — see our propagation guide.'],
+    tips: ['Many cuttings can be propagated - see our propagation guide.'],
     related: ['rubber-plant', 'syngonium', 'jade-plant'],
   },
   {

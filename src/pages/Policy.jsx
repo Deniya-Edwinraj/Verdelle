@@ -9,12 +9,12 @@ import { usePageMeta } from '../hooks/usePageMeta';
 const PAGES = {
   shipping: {
     title: 'Shipping & Returns',
-    intro: 'How we get your plants to you safely — and what happens if something isn’t right.',
+    intro: 'How we get your plants to you safely - and what happens if something isn’t right.',
     sections: [
       ['Dispatch', ['Orders are usually packed and dispatched within 1–2 business days. We may hold live plants during extreme heat or cold to protect them.']],
-      ['Delivery options', [`${SITE.shipping.standard.label}: ${money(SITE.shipping.standard.price)} — free on orders over ${money(SITE.freeShippingThreshold)}.`, `${SITE.shipping.express.label}: ${money(SITE.shipping.express.price)}.`, 'Delivery times are estimates.']],
-      [`${SITE.guaranteeDays}-day plant guarantee`, [`If a plant arrives damaged, or struggles within ${SITE.guaranteeDays} days of delivery despite proper care, send us a photo and we’ll arrange a replacement or refund.`, 'Repotting a plant within the guarantee period may affect a claim — please contact us first.', 'Some leaf drop or droop after travel is normal and usually recovers within a week or two.']],
-      ['Returns', ['Unused pots, planters and accessories can be returned within 30 days.', 'For hygiene and plant-health reasons, healthy live plants can’t be returned once delivered — but please contact us if you have a concern.']],
+      ['Delivery options', [`${SITE.shipping.standard.label}: ${money(SITE.shipping.standard.price)} - free on orders over ${money(SITE.freeShippingThreshold)}.`, `${SITE.shipping.express.label}: ${money(SITE.shipping.express.price)}.`, 'Delivery times are estimates.']],
+      [`${SITE.guaranteeDays}-day plant guarantee`, [`If a plant arrives damaged, or struggles within ${SITE.guaranteeDays} days of delivery despite proper care, send us a photo and we’ll arrange a replacement or refund.`, 'Repotting a plant within the guarantee period may affect a claim - please contact us first.', 'Some leaf drop or droop after travel is normal and usually recovers within a week or two.']],
+      ['Returns', ['Unused pots, planters and accessories can be returned within 30 days.', 'For hygiene and plant-health reasons, healthy live plants can’t be returned once delivered - but please contact us if you have a concern.']],
     ],
   },
   privacy: {
@@ -30,11 +30,11 @@ const PAGES = {
       [
         'Information we collect',
         [
-          'Contact details — your name, email address, phone number and delivery and billing addresses.',
-          'Order details — the plants and products you buy, delivery choices, discount codes used and your order history.',
-          'Account details — your login email, saved addresses and wishlist, if you create an account.',
-          'Messages — anything you send us through the contact form, email or social media, including photos of plants that arrived damaged.',
-          'Technical details — basic device and browser information needed to keep the website working and secure.',
+          'Contact details - your name, email address, phone number and delivery and billing addresses.',
+          'Order details - the plants and products you buy, delivery choices, discount codes used and your order history.',
+          'Account details - your login email, saved addresses and wishlist, if you create an account.',
+          'Messages - anything you send us through the contact form, email or social media, including photos of plants that arrived damaged.',
+          'Technical details - basic device and browser information needed to keep the website working and secure.',
         ],
       ],
       [
@@ -50,7 +50,7 @@ const PAGES = {
           'To handle plant arrival claims, replacements, refunds and returns.',
           'To answer your questions and give plant-care support.',
           'To manage your account, wishlist and saved addresses.',
-          'To send our newsletter, plant-care tips and offers — only if you have signed up, and you can unsubscribe at any time.',
+          'To send our newsletter, plant-care tips and offers - only if you have signed up, and you can unsubscribe at any time.',
           'To prevent fraud, keep our website secure and meet our legal and tax obligations.',
         ],
       ],

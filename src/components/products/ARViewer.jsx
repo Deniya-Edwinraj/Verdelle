@@ -169,7 +169,7 @@ export default function ARViewer({ product, size, onSizeChange, autoOpen = false
               )}
               {ar.sample && (
                 <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-white/85 px-3 py-1.5 text-[11px] font-medium text-forest shadow-sm backdrop-blur">
-                  <Info size={12} /> Representative model — your plant will differ
+                  <Info size={12} /> Representative model - your plant will differ
                 </span>
               )}
             </div>

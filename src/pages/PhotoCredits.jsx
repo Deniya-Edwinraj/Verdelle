@@ -172,7 +172,7 @@ export default function PhotoCredits() {
             <Camera size={22} strokeWidth={1.6} />
           </span>
           <p className="mt-5 font-serif text-2xl leading-snug text-ink md:text-[28px]">
-            Every image tells a <em className="italic text-botanical">green story</em> — thank you for sharing yours.
+            Every image tells a <em className="italic text-botanical">green story</em> - thank you for sharing yours.
           </p>
         </div>
       </section>

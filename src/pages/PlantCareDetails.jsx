@@ -185,7 +185,7 @@ export default function PlantCareDetails() {
             </aside>
           )}
 
-          <DemoNotice className="mt-8">General guidance only — plant needs vary with climate, soil, pot and season. For pets that may have eaten a plant, contact your vet.</DemoNotice>
+          <DemoNotice className="mt-8">General guidance only - plant needs vary with climate, soil, pot and season. For pets that may have eaten a plant, contact your vet.</DemoNotice>
 
           <Link
             to="/plant-care"

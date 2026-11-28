@@ -8,7 +8,7 @@ import { useToast } from '../context/ToastContext';
 import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function OfficePlants() {
-  usePageMeta('Office Plant Rental', 'Plant rental for offices and workplaces — plants, planters, installation, regular care visits and free replacements for one monthly fee.');
+  usePageMeta('Office Plant Rental', 'Plant rental for offices and workplaces - plants, planters, installation, regular care visits and free replacements for one monthly fee.');
   const notify = useToast();
   const [, setRequests] = useLocalStorage('gn_rental_requests', []);
   const [plan, setPlan] = useState('workplace');
@@ -26,7 +26,7 @@ export default function OfficePlants() {
     const req = { id: `RENT-${Date.now().toString().slice(-6)}`, plan, ...form, date: new Date().toISOString() };
     setRequests((cur) => [req, ...cur]);
     setSent(req);
-    notify('Thanks — our workplace team will be in touch');
+    notify('Thanks - our workplace team will be in touch');
   };
 
   const input = 'h-12 w-full rounded-2xl bg-card/70 px-4 text-sm outline-none ring-1 ring-line/70 transition focus:bg-white focus:ring-2 focus:ring-botanical/40';
@@ -37,7 +37,7 @@ export default function OfficePlants() {
       <PageHero
         eyebrow="Plants for business"
         title="Office plant rental"
-        subtitle="Beautiful, healthy plants for your workplace — designed, installed and cared for by us, for one simple monthly fee."
+        subtitle="Beautiful, healthy plants for your workplace - designed, installed and cared for by us, for one simple monthly fee."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Office plants' }]}
         plants={['areca', 'snake']}
       />

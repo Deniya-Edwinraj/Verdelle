@@ -100,7 +100,7 @@
     display: none;
   }
 
-  /* Slim, rounded sage scrollbar — subtle until hovered */
+  /* Slim, rounded sage scrollbar - subtle until hovered */
   .thin-scrollbar {
     scrollbar-gutter: stable;
   }

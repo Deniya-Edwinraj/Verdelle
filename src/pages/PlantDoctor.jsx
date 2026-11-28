@@ -54,7 +54,7 @@ const nextDays = () =>
     .slice(0, 6);
 
 export default function PlantDoctor() {
-  usePageMeta('Plant Doctor', 'Diagnose yellow leaves, brown tips, drooping and pests — or ask the Verdelle plant team for personal advice.');
+  usePageMeta('Plant Doctor', 'Diagnose yellow leaves, brown tips, drooping and pests - or ask the Verdelle plant team for personal advice.');
   const notify = useToast();
   const [requests, setRequests] = useLocalStorage('gn_doctor_requests', []);
   const [picked, setPicked] = useState([]);
@@ -79,7 +79,7 @@ export default function PlantDoctor() {
       setPhoto(await shrink(f));
       setError('');
     } catch {
-      setError('We couldn’t read that image — try another one');
+      setError('We couldn’t read that image - try another one');
     }
   };
 
@@ -112,7 +112,7 @@ export default function PlantDoctor() {
       <PageHero
         eyebrow="Plant Doctor"
         title="What’s wrong with my plant?"
-        subtitle="Pick the symptoms you’re seeing for instant advice — or ask our plant team for a personal diagnosis."
+        subtitle="Pick the symptoms you’re seeing for instant advice - or ask our plant team for a personal diagnosis."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Plant Care', to: '/plant-care' }, { label: 'Plant Doctor' }]}
         plants={['calathea', 'boston-fern']}
       />
@@ -240,7 +240,7 @@ export default function PlantDoctor() {
               Ask our <em className="font-normal italic text-sage-soft">plant team</em>
             </h2>
             <p className="mt-3 max-w-md text-[15px] leading-relaxed text-white/70">
-              Send a photo and a few details and one of our plant specialists will reply with a personal diagnosis — even if your plant didn’t come from us.
+              Send a photo and a few details and one of our plant specialists will reply with a personal diagnosis - even if your plant didn’t come from us.
             </p>
             <ul className="mt-8 space-y-3">
               {[
@@ -339,7 +339,7 @@ export default function PlantDoctor() {
                         </span>
                       ) : (
                         <label htmlFor="pd-photo" className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-dashed border-sage px-4 py-2.5 text-sm font-medium text-forest transition hover:bg-mist/50">
-                          <ImagePlus size={16} /> Add a photo — it helps a lot
+                          <ImagePlus size={16} /> Add a photo - it helps a lot
                         </label>
                       )}
                     </div>

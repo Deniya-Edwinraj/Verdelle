@@ -52,7 +52,7 @@ export const SUBSCRIPTION_PLANS = [
   {
     key: 'pet-friendly',
     name: 'Pet-Friendly Club',
-    blurb: 'Plants listed as non-toxic to cats and dogs — peace of mind for pet parents.',
+    blurb: 'Plants listed as non-toxic to cats and dogs - peace of mind for pet parents.',
     price: 39,
     includes: ['One pet-friendly plant (17 cm pot)', 'Matching ceramic planter', 'Printed care card'],
     sample: ['calathea', 'spider-plant', 'peperomia'],
@@ -122,7 +122,7 @@ export const SYMPTOMS = [
     label: 'Yellow leaves',
     causes: [
       ['Overwatering', 'The most common cause. Soil that stays wet starves roots of air.', 'Let the top few centimetres dry out before watering, and empty saucers after 15–30 minutes.'],
-      ['Natural ageing', 'One or two old lower leaves yellowing is normal.', 'Snip them off at the base — nothing else needed.'],
+      ['Natural ageing', 'One or two old lower leaves yellowing is normal.', 'Snip them off at the base - nothing else needed.'],
       ['Too little light', 'Leaves far from the window yellow and drop.', 'Move the plant closer to a bright window, out of harsh direct sun.'],
     ],
     guide: 'yellow-leaves',
@@ -141,7 +141,7 @@ export const SYMPTOMS = [
     key: 'drooping',
     label: 'Drooping or wilting',
     causes: [
-      ['Thirsty', 'Dry soil and limp leaves — common with peace lilies.', 'Water thoroughly; most plants perk up within hours.'],
+      ['Thirsty', 'Dry soil and limp leaves - common with peace lilies.', 'Water thoroughly; most plants perk up within hours.'],
       ['Root rot', 'Wet soil but still wilting, sometimes with a sour smell.', 'Remove from the pot, trim soft brown roots and repot in fresh, free-draining mix.'],
       ['Transplant or travel stress', 'Normal for a week or two after delivery or repotting.', 'Keep it in bright, indirect light and avoid moving it again.'],
     ],
@@ -160,7 +160,7 @@ export const SYMPTOMS = [
     key: 'pests',
     label: 'Bugs or sticky leaves',
     causes: [
-      ['Fungus gnats', 'Tiny flies around the soil — a sign it stays too damp.', 'Let the soil dry out more between waterings and use yellow sticky traps.'],
+      ['Fungus gnats', 'Tiny flies around the soil - a sign it stays too damp.', 'Let the soil dry out more between waterings and use yellow sticky traps.'],
       ['Spider mites', 'Fine webbing and speckled leaves, often in dry air.', 'Wipe leaves, shower the plant and raise humidity; isolate it from others.'],
       ['Mealybugs or scale', 'White fluffy spots or brown bumps, sticky residue.', 'Dab with a cotton bud dipped in rubbing alcohol; repeat weekly.'],
     ],
@@ -183,10 +183,10 @@ export const SYMPTOMS = [
 /* ------------------------------------------------------------------ */
 export const COURSE_DAYS = [
   ['Welcome home', 'Unboxing, the first 48 hours and how to help a new plant settle in.'],
-  ['Reading the light', 'How to judge the light in every room — and which plants love it.'],
+  ['Reading the light', 'How to judge the light in every room - and which plants love it.'],
   ['Watering without worry', 'The finger test, drainage and the #1 mistake new plant parents make.'],
   ['Spotting trouble early', 'What yellow leaves, brown tips and drooping are really telling you.'],
-  ['Growing your jungle', 'Feeding, repotting and propagating — plus your graduation gift.'],
+  ['Growing your jungle', 'Feeding, repotting and propagating - plus your graduation gift.'],
 ];
 
 /* ------------------------------------------------------------------ */
